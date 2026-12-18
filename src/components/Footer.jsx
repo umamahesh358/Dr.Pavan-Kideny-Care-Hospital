@@ -5,23 +5,25 @@ import { useLocation } from 'react-router-dom'
 
 const quickLinks = [
   { label: 'Home',         hash: '#home' },
+  { label: 'Services',     hash: '#services' },
   { label: 'About',        hash: '#about' },
-  { label: 'Specialities', hash: '#services' },
+  { label: 'Specialities', hash: '#specialities' },
   { label: 'Team',         hash: '#doctor', page: '/team' },
   { label: 'Doctor',       hash: '#doctor' },
   { label: 'Contact',      hash: '#contact' },
 ]
 
 const services = [
-  { label: 'CKD Management',       link: '/services/ckd' },
-  { label: 'Dialysis Support',     link: '/services/dialysis' },
-  { label: 'Kidney Stone Care',    link: '/services/kidney-stones' },
-  { label: 'AKI Treatment',        link: '/services/aki' },
-  { label: 'Transplant Follow-Up', link: '/services/transplant' },
-  { label: 'CT Scan',              link: '/services/ct-scan' },
-  { label: 'Ultrasonography (USG)',link: '/services/ultrasonography' },
-  { label: 'Digital X-ray',        link: '/services/digital-x-ray' },
-  { label: 'Hormone Assays',       link: '/services/advanced-hormone-assays' },
+  { label: 'CKD Care',                 link: '/services/ckd' },
+  { label: 'AKI Treatment',            link: '/services/aki' },
+  { label: 'Nephrotic Syndrome',       link: '/services/nephrotic-syndrome' },
+  { label: 'Diabetic Kidney Disease',  link: '/services/diabetic-kidney-disease' },
+  { label: 'Hypertension Care',        link: '/services/hypertension' },
+  { label: 'Kidney Infections',        link: '/services/kidney-infections' },
+  { label: 'Kidney Stones',            link: '/services/kidney-stones' },
+  { label: 'Pediatric Kidney Care',    link: '/services/pediatric-kidney-diseases' },
+  { label: 'Dialysis Support',         link: '/services/dialysis' },
+  { label: 'Kidney Transplantation',   link: '/services/transplant' },
 ]
 
 const linkHoverStyle = { color: '#FB6603' }

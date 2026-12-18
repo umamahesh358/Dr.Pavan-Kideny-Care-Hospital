@@ -14,4 +14,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://www.example.com/services/ckd</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/aki</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/nephrotic-syndrome</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/diabetic-kidney-disease</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/hypertension</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/kidney-infections</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/kidney-stones</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/pediatric-kidney-diseases</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/dialysis</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/transplant</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/ct-scan</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/services/ultrasonography</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/services/digital-x-ray</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/services/advanced-hormone-assays</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/services/nephrology</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/urology</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/general-medicine</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/services/general-surgery</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

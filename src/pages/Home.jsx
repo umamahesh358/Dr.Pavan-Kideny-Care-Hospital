@@ -1,3 +1,5 @@
+import { useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import SEO from '../components/SEO'
 import HeroSection from '../components/HeroSection'
@@ -12,6 +14,16 @@ import Footer from '../components/Footer'
 import { clinicSchema } from '../lib/schema'
 
 export default function Home() {
+  const { hash } = useLocation()
+
+  useEffect(() => {
+    if (!hash) return
+    const target = document.getElementById(hash.slice(1))
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth' })
+    }
+  }, [hash])
+
   return (
     <>
       <SEO
