@@ -83,19 +83,19 @@ export default function Team() {
       <Navbar />
 
       {/* ── Hero header ── */}
-      <section className="bg-hero relative overflow-hidden pt-36 pb-20 sm:pt-40 sm:pb-28">
-        <div className="absolute top-10 right-[6%] w-[440px] h-[440px] rounded-full pointer-events-none"
+      <section className="bg-hero relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28">
+        <div className="absolute top-10 right-[6%] w-[280px] sm:w-[440px] h-[280px] sm:h-[440px] rounded-full pointer-events-none"
           style={{ background: 'radial-gradient(circle, rgba(251,102,3,0.12), transparent 70%)', filter: 'blur(40px)' }} />
-        <div className="absolute bottom-0 left-[4%] w-[360px] h-[360px] rounded-full pointer-events-none"
+        <div className="absolute bottom-0 left-[4%] w-[240px] sm:w-[360px] h-[240px] sm:h-[360px] rounded-full pointer-events-none"
           style={{ background: 'radial-gradient(circle, rgba(113,9,8,0.08), transparent 70%)', filter: 'blur(40px)' }} />
 
         <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-6">
-          <Link to="/" className="inline-flex items-center gap-2 mb-8 text-sm font-semibold"
+          <Link to="/" className="inline-flex items-center gap-2 mb-6 sm:mb-8 text-[15px] font-semibold"
             style={{ color: '#A35E5D' }}>
             <ArrowLeft size={16} /> Back to Home
           </Link>
 
-          <div className="grid lg:grid-cols-[360px_1fr] gap-12 lg:gap-16 items-center">
+          <div className="grid lg:grid-cols-[340px_1fr] gap-10 lg:gap-16 items-center">
             {/* Portrait */}
             <motion.div
               initial={{ opacity: 0, scale: 0.88 }}
@@ -104,17 +104,15 @@ export default function Team() {
               className="relative flex items-center justify-center mx-auto"
             >
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                <div className="w-72 h-72 rounded-full"
+                <div className="w-56 h-56 sm:w-72 sm:h-72 rounded-full"
                   style={{ background: 'radial-gradient(circle, rgba(251,102,3,0.14) 0%, transparent 70%)' }} />
               </div>
-              <div className="relative"
+              <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-[300px] lg:h-[300px] rounded-full p-2"
                 style={{
-                  width: 300, height: 300, borderRadius: '50%',
                   background: 'rgba(255,255,255,0.15)',
                   backdropFilter: 'blur(20px)', WebkitBackdropFilter: 'blur(20px)',
                   border: '2px solid rgba(255,255,255,0.30)',
                   boxShadow: '0 32px 80px rgba(113,9,8,0.18), 0 8px 24px rgba(251,102,3,0.10)',
-                  padding: 8,
                 }}>
                 <div className="w-full h-full rounded-full overflow-hidden bg-white/40">
                   <img
@@ -133,15 +131,14 @@ export default function Team() {
               transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
             >
               <p className="mb-3" style={sectionLabel}>Meet Our Team</p>
-              <h1 className="font-display font-bold leading-tight mb-3"
-                style={{ fontSize: 52, color: '#710908' }}>
+              <h1 className="font-display font-bold leading-tight mb-3 text-3xl sm:text-4xl lg:text-[52px] text-[#710908]">
                 Dr. Pavan Kumar
               </h1>
-              <p className="mb-6 font-semibold" style={{ fontSize: 19, color: '#FB6603' }}>
+              <p className="mb-5 sm:mb-6 font-semibold text-base sm:text-lg text-[#FB6603]">
                 Consultant Nephrologist &amp; Kidney Specialist · MBBS, MD, DM (Nephrology)
               </p>
-              <p className="leading-relaxed mb-8" style={{ fontSize: 18, color: '#A35E5D', maxWidth: 620 }}>
-                As the founder of Dr. Pavan Kidney Care Centre, Dr. Pavan Kumar is a super-specialty
+              <p className="leading-relaxed mb-7 sm:mb-8 text-base sm:text-lg text-[#A35E5D] max-w-[620px]">
+                As the founder of Dr. Pavan Kidney Care, Dr. Pavan Kumar is a super-specialty
                 trained nephrologist bringing over 15 years of dedicated expertise to the complete
                 spectrum of kidney disorders—from early-stage CKD to complex dialysis and transplant care.
               </p>
@@ -172,10 +169,10 @@ export default function Team() {
         <div className="relative z-10 max-w-[900px] mx-auto px-5 sm:px-6">
           <motion.div {...fadeUp}>
             <p className="mb-3" style={sectionLabel}>Professional Profile</p>
-            <h2 className="font-display font-bold mb-6" style={{ fontSize: 40, color: '#710908' }}>
+            <h2 className="font-display font-bold mb-6 text-2xl sm:text-3xl lg:text-[40px] text-[#710908]">
               A Lifelong Commitment to Advanced Kidney Care
             </h2>
-            <div className="space-y-5" style={{ fontSize: 18, color: '#A35E5D', lineHeight: 1.75 }}>
+            <div className="space-y-5 text-base sm:text-lg text-[#A35E5D] leading-relaxed">
               <p>
                 Dr. Pavan Kumar completed his MBBS followed by an MD in General Medicine, before earning
                 a DM in Nephrology—the highest super-specialty qualification in kidney medicine. This
@@ -205,7 +202,7 @@ export default function Team() {
         <div className="relative z-10 max-w-[1100px] mx-auto px-5 sm:px-6">
           <motion.div {...fadeUp} className="text-center mb-14">
             <p className="mb-3" style={sectionLabel}>Education &amp; Training</p>
-            <h2 className="font-display font-bold" style={{ fontSize: 40, color: '#710908' }}>
+            <h2 className="font-display font-bold text-2xl sm:text-3xl lg:text-[40px] text-[#710908]">
               Qualifications
             </h2>
           </motion.div>
@@ -220,7 +217,7 @@ export default function Team() {
                 </div>
                 <h3 className="font-display font-bold mb-2" style={{ fontSize: 22, color: '#710908' }}>{e.degree}</h3>
                 <p className="mb-2" style={{ fontSize: 15, color: '#FB6603', fontWeight: 600 }}>{e.detail}</p>
-                <p style={{ fontSize: 14, color: '#A35E5D' }}>{e.note}</p>
+                <p style={{ fontSize: 15, color: '#A35E5D' }}>{e.note}</p>
               </motion.div>
             ))}
           </div>
@@ -232,7 +229,7 @@ export default function Team() {
         <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-6">
           <motion.div {...fadeUp} className="text-center mb-14">
             <p className="mb-3" style={sectionLabel}>Clinical Focus</p>
-            <h2 className="font-display font-bold" style={{ fontSize: 40, color: '#710908' }}>
+            <h2 className="font-display font-bold text-2xl sm:text-3xl lg:text-[40px] text-[#710908]">
               Areas of Expertise
             </h2>
           </motion.div>
@@ -301,7 +298,7 @@ export default function Team() {
                       background: 'rgba(255,255,255,0.65)',
                       border: '1px solid rgba(113,9,8,0.12)',
                       borderRadius: 60, padding: '8px 18px',
-                      fontSize: 14, fontWeight: 600, color: '#710908',
+                      fontSize: 15, fontWeight: 600, color: '#710908',
                     }}>{l}</span>
                   ))}
                 </div>
@@ -316,8 +313,7 @@ export default function Team() {
         <div className="relative z-10 max-w-[820px] mx-auto px-5 sm:px-6 text-center">
           <motion.div {...fadeUp}>
             <Quote size={44} style={{ color: '#FB6603', opacity: 0.25 }} className="mx-auto mb-6" />
-            <p className="font-display leading-relaxed mb-6"
-              style={{ fontSize: 26, color: '#710908', lineHeight: 1.5 }}>
+            <p className="font-display leading-relaxed mb-6 text-xl sm:text-2xl lg:text-[26px] text-[#710908]">
               "Every kidney is worth protecting. My goal is not merely to treat a disease, but to give
               each patient more good years of healthy living—with dignity, clarity, and unwavering support."
             </p>

@@ -32,7 +32,7 @@ export const physicianSchema = {
   telephone: '+91-98765-43210',
   email: 'info@drpavankidneycare.com',
   address: clinicAddress,
-  worksFor: { '@type': 'MedicalClinic', name: "Dr. Pavan's Kidney Care Clinic" },
+  worksFor: { '@type': 'MedicalClinic', name: "Dr. Pavan Kidney Care" },
   memberOf: [
     'Indian Society of Nephrology (ISN)',
     'Indian Medical Association (IMA)',
@@ -45,11 +45,11 @@ export const physicianSchema = {
 export const clinicSchema = {
   '@context': 'https://schema.org',
   '@type': 'MedicalClinic',
-  '@id': `${origin}/#clinic`,
-  name: "Dr. Pavan's Kidney Care Clinic",
-  alternateName: 'Dr. Pavan Kumar Nephrology Clinic',
+  '@id': `${origin}/#centre`,
+  name: "Dr. Pavan Kidney Care",
+  alternateName: 'Dr. Pavan Kumar Nephrology Centre',
   description:
-    "Dr. Pavan's Kidney Care Clinic is a leading nephrology centre in Poranki, Vijayawada, Andhra Pradesh — offering expert kidney specialist and best nephrologist care for CKD, dialysis, kidney stones, hypertension and kidney transplant follow-up.",
+    "Dr. Pavan Kidney Care is a leading nephrology centre in Poranki, Vijayawada, Andhra Pradesh — offering expert kidney specialist and best nephrologist care for CKD, dialysis, kidney stones, hypertension and kidney transplant follow-up.",
   url: origin,
   image: `${origin}/logos/logo.png`,
   logo: `${origin}/logos/logo.png`,

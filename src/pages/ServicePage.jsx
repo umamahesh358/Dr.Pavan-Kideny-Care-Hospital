@@ -33,7 +33,7 @@ function FaqItem({ question, answer, accent }) {
         onClick={() => setOpen(!open)}
         className="w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left cursor-pointer"
       >
-        <span className="font-semibold text-sm sm:text-base text-[#1a0a0a] leading-snug">{question}</span>
+        <span className="font-semibold text-[15px] sm:text-base text-[#1a0a0a] leading-snug">{question}</span>
         <motion.span
           animate={{ rotate: open ? 180 : 0 }}
           transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
@@ -51,7 +51,7 @@ function FaqItem({ question, answer, accent }) {
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
             className="overflow-hidden"
           >
-            <div className="px-5 sm:px-6 pb-5 text-sm text-[#4a0605]/65 leading-relaxed">
+            <div className="px-5 sm:px-6 pb-5 text-[15px] text-[#4a0605]/65 leading-relaxed">
               {answer}
             </div>
           </motion.div>
@@ -126,7 +126,7 @@ export default function ServicePage() {
           <motion.button
             {...fadeUp(0)}
             onClick={() => navigate(-1)}
-            className="inline-flex items-center gap-2 text-sm font-semibold text-[#710908]/70 hover:text-[#710908] mb-8 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-[15px] font-semibold text-[#710908]/70 hover:text-[#710908] mb-8 transition-colors cursor-pointer"
           >
             <ArrowLeft size={16} /> Back
           </motion.button>
@@ -222,7 +222,7 @@ export default function ServicePage() {
                   <CheckCircle2 size={17} style={{ color: accent }} />
                 </div>
                 <div>
-                  <div className="font-semibold text-[#1a0a0a] text-sm mb-1">{pt}</div>
+                  <div className="font-semibold text-[#1a0a0a] text-[15px] mb-1">{pt}</div>
                   <div className="text-xs text-[#4a0605]/60 leading-relaxed">{detail}</div>
                 </div>
               </motion.div>

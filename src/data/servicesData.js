@@ -13,6 +13,9 @@ export const HOME_HIGHLIGHT_SLUGS = [
   'diabetic-kidney-disease',
   'kidney-infections',
   'kidney-stones',
+  'pediatric-kidney-diseases',
+  'dialysis',
+  'transplant',
 ]
 
 export const CLINICAL_SLUGS = [
@@ -40,6 +43,8 @@ export const SPECIALTY_SLUGS = [
   'urology',
   'general-medicine',
   'general-surgery',
+  'ophthalmology',
+  'vascular-surgery',
 ]
 
 export const SERVICES = {
@@ -58,7 +63,7 @@ export const SERVICES = {
     metaDescription: 'Comprehensive Chronic Kidney Disease (CKD) staging, medication management, dietary planning, and long-term nephrology care at Dr. Pavan Kidney Care Centre, Vijayawada.',
     intro: `Chronic Kidney Disease (CKD) is a gradual, long-term decline in the kidneys' ability to filter waste products and excess fluid from the blood. Because the kidneys can compensate for early loss of function, CKD often develops silently without noticeable symptoms in its initial stages. By the time fatigue, ankle swelling, changes in urination, or appetite loss appear, kidney function may already have reduced significantly — which is why proactive screening and early specialist care make a decisive difference.
 
-At Dr. Pavan's Kidney Care Clinic, we focus on early detection, accurate staging (Stages 1 to 5 using eGFR and urine albumin-to-creatinine ratio), and identifying underlying drivers such as diabetes, hypertension, or glomerular inflammation. Patients travelling from Poranki, Vijayawada, Machilipatnam, and surrounding districts across Andhra Pradesh receive clear, unhurried explanations of their reports and stage of kidney health.
+At Dr. Pavan Kidney Care, we focus on early detection, accurate staging (Stages 1 to 5 using eGFR and urine albumin-to-creatinine ratio), and identifying underlying drivers such as diabetes, hypertension, or glomerular inflammation. Patients travelling from Poranki, Vijayawada, Machilipatnam, and surrounding districts across Andhra Pradesh receive clear, unhurried explanations of their reports and stage of kidney health.
 
 Dr. Pavan Kumar's approach to CKD is methodical and deeply personalised. Each consultation considers not only laboratory trends, but also your daily routine, existing medications, and traditional dietary habits — because sustainable kidney protection requires a practical plan that fits the person, not just the diagnosis.
 
@@ -97,7 +102,7 @@ Through targeted blood pressure control, kidney-protective medications, avoidanc
 
 Prompt medical attention is essential because early intervention can often reverse AKI and restore normal or near-normal kidney function. Warning signs can include a sudden drop in urine output, swelling in the legs or face, shortness of breath, confusion, nausea, or severe weakness — though in hospitalised patients, AKI may first be detected through rising serum creatinine on blood tests.
 
-At Dr. Pavan's Kidney Care Clinic, AKI is treated with urgency and clarity. Dr. Pavan Kumar performs a systematic evaluation to distinguish between pre-renal causes (reduced blood flow), intrinsic kidney injury, and post-renal causes (urinary obstruction), using focused blood panels, urine studies, and bedside ultrasonography.
+At Dr. Pavan Kidney Care, AKI is treated with urgency and clarity. Dr. Pavan Kumar performs a systematic evaluation to distinguish between pre-renal causes (reduced blood flow), intrinsic kidney injury, and post-renal causes (urinary obstruction), using focused blood panels, urine studies, and bedside ultrasonography.
 
 Careful correction of fluid status, dangerous electrolyte imbalances such as high potassium, and immediate medication review form the cornerstone of recovery. Even after creatinine improves, structured post-AKI follow-up is provided so we can confirm full recovery and reduce the long-term risk of developing chronic kidney disease.`,
     points: [
@@ -134,7 +139,7 @@ Careful correction of fluid status, dangerous electrolyte imbalances such as hig
 
 Patients with nephrotic syndrome often notice puffiness around the eyes in the morning, swelling in the feet, ankles, legs, or abdomen, unexplained weight gain from fluid retention, fatigue, and noticeably foamy or bubbly urine. Nephrotic syndrome can affect both children and adults, and its underlying causes range from primary glomerular conditions (such as minimal change disease, focal segmental glomerulosclerosis, or membranous nephropathy) to secondary causes like diabetes or autoimmune conditions.
 
-At Dr. Pavan's Kidney Care Clinic, evaluation begins with precise quantification of protein loss (urine dipstick, urine protein-to-creatinine ratio, or 24-hour urine collection), blood albumin, lipid profile, kidney function tests, and — where appropriate in adults or complex cases — kidney biopsy coordination to pinpoint the exact diagnosis.
+At Dr. Pavan Kidney Care, evaluation begins with precise quantification of protein loss (urine dipstick, urine protein-to-creatinine ratio, or 24-hour urine collection), blood albumin, lipid profile, kidney function tests, and — where appropriate in adults or complex cases — kidney biopsy coordination to pinpoint the exact diagnosis.
 
 Treatment focuses both on relieving uncomfortable swelling with diuretics and salt moderation, and on protecting the kidney filters through blood-pressure/protein-reducing medicines (ACE inhibitors or ARBs) and, when indicated, carefully monitored corticosteroids or immunosuppressive therapy to achieve lasting remission.`,
     points: [
@@ -152,9 +157,9 @@ Treatment focuses both on relieving uncomfortable swelling with diuretics and sa
       { question: 'Can nephrotic syndrome go into remission?', answer: 'Yes. With timely diagnosis, adherence to prescribed medications, salt control, and regular follow-up, many patients achieve complete or partial remission and maintain healthy kidney function.' },
     ],
     accent: '#A35E5D',
-    image: '/images/nephrotic-syndrome.jpg',
+    image: '/images/nephrotic-syndrome.png',
     alt: 'Nephrotic syndrome glomerular care visual',
-    suggestedFile: '/images/nephrotic-syndrome.jpg',
+    suggestedFile: '/images/nephrotic-syndrome.png',
   },
 
   'diabetic-kidney-disease': {
@@ -171,7 +176,7 @@ Treatment focuses both on relieving uncomfortable swelling with diuretics and sa
 
 In its earliest stage, DKD shows up only as small amounts of albumin protein leaking into the urine (microalbuminuria) or subtle changes in filtration rate (eGFR). As the condition advances without treatment, patients may notice persistent ankle or facial swelling, foamy urine, worsening blood pressure control, fatigue, or changing insulin and tablet requirements.
 
-At Dr. Pavan's Kidney Care Clinic, diabetic kidney care combines early detection (annual urine albumin-to-creatinine ratio and eGFR testing) with modern kidney-protective therapy. Beyond steady blood sugar control, current nephrology guidelines highlight specific medications — such as ACE inhibitors or ARBs, SGLT2 inhibitors, and other cardio-renal protective agents — that actively lower pressure inside the kidney filters and slow progression.
+At Dr. Pavan Kidney Care, diabetic kidney care combines early detection (annual urine albumin-to-creatinine ratio and eGFR testing) with modern kidney-protective therapy. Beyond steady blood sugar control, current nephrology guidelines highlight specific medications — such as ACE inhibitors or ARBs, SGLT2 inhibitors, and other cardio-renal protective agents — that actively lower pressure inside the kidney filters and slow progression.
 
 Every patient receives coordinated blood-sugar, blood-pressure, and dietary counselling tailored to South Indian meals, along with clear guidance on avoiding over-the-counter NSAID painkillers that can suddenly worsen diabetic kidneys.`,
     points: [
@@ -208,7 +213,7 @@ Every patient receives coordinated blood-sugar, blood-pressure, and dietary coun
 
 High blood pressure rarely causes obvious symptoms on its own, yet uncontrolled readings silently accelerate kidney scarring. In some patients — particularly younger adults, those with sudden severe hypertension, or individuals whose blood pressure remains high despite taking three or more medications (resistant hypertension) — an underlying kidney or hormonal cause may be responsible.
 
-At Dr. Pavan's Kidney Care Clinic, Dr. Pavan Kumar evaluates both primary hypertension and secondary causes such as chronic kidney disease, renal artery narrowing (renovascular hypertension), and adrenal hormone imbalances. We review existing prescriptions carefully, simplifying complex regimens where possible and choosing kidney-protective medicines suited to your clinical profile.
+At Dr. Pavan Kidney Care, Dr. Pavan Kumar evaluates both primary hypertension and secondary causes such as chronic kidney disease, renal artery narrowing (renovascular hypertension), and adrenal hormone imbalances. We review existing prescriptions carefully, simplifying complex regimens where possible and choosing kidney-protective medicines suited to your clinical profile.
 
 Patients also receive clear instructions on accurate home blood pressure tracking, realistic sodium reduction tailored to home cooking, and regular monitoring of kidney, heart, and retinal health.`,
     points: [
@@ -245,7 +250,7 @@ Patients also receive clear instructions on accurate home blood pressure trackin
 
 Symptoms often develop quickly over hours or a couple of days and commonly include fever and chills, pain in the back, side (flank), or groin, painful or burning urination, frequent or urgent need to pass urine, cloudy or blood-tinged urine, and nausea or vomiting. In infants, elderly individuals, or people with diabetes, warning signs may be subtler — such as unexplained high fever, sudden weakness, or confusion.
 
-At Dr. Pavan's Kidney Care Clinic, diagnosis combines clinical examination with urinalysis and urine culture (to pinpoint the exact bacteria and select the most effective antibiotic), blood tests when systemic illness is suspected, and ultrasound or CT imaging when recurrent infections, severe pain, or suspected stones and urinary blockages are present.
+At Dr. Pavan Kidney Care, diagnosis combines clinical examination with urinalysis and urine culture (to pinpoint the exact bacteria and select the most effective antibiotic), blood tests when systemic illness is suspected, and ultrasound or CT imaging when recurrent infections, severe pain, or suspected stones and urinary blockages are present.
 
 Beyond resolving the active infection — whether via targeted oral antibiotics or hospital coordination for intravenous (IV) therapy in severe cases — we investigate why infections keep returning and provide clear hydration and urinary hygiene guidance to protect long-term kidney health.`,
     points: [
@@ -280,7 +285,7 @@ Beyond resolving the active infection — whether via targeted oral antibiotics 
     metaDescription: 'Comprehensive kidney stone evaluation, ultrasound & CT diagnosis, medical therapy, urology coordination, and recurrence prevention at Dr. Pavan Kidney Care Centre.',
     intro: `Kidney stones are hard mineral and salt deposits that form inside the kidneys when urine becomes overly concentrated. While small stones may pass quietly, stones that move into the ureter can cause sudden, intense pain in the back, side, or lower abdomen, often accompanied by nausea, vomiting, burning urination, or blood in the urine.
 
-Without finding out why a stone formed, kidney stones frequently return. At Dr. Pavan's Kidney Care Clinic, we look beyond immediate pain relief to identify the underlying metabolic, dietary, and structural factors driving stone formation — whether calcium oxalate, uric acid, struvite, or cystine stones.
+Without finding out why a stone formed, kidney stones frequently return. At Dr. Pavan Kidney Care, we look beyond immediate pain relief to identify the underlying metabolic, dietary, and structural factors driving stone formation — whether calcium oxalate, uric acid, struvite, or cystine stones.
 
 Diagnosis typically includes urine evaluation, blood tests for calcium, uric acid, and kidney function, and targeted imaging such as kidney ultrasound or CT KUB to determine stone size, location, and whether urine flow is blocked. Small stones are often managed medically with hydration and medical expulsion therapy, while larger or obstructing stones are coordinated promptly with urology for minimally invasive procedures.
 
@@ -309,7 +314,7 @@ Once the acute episode is resolved, we perform a metabolic stone work-up and pro
     slug: 'pediatric-kidney-diseases',
     category: 'clinical',
     badge: 'Pediatric Nephrology',
-    cardTitle: 'Pediatric Kidney Diseases',
+    cardTitle: 'Pediatric Kidney Care',
     cardDesc: 'Gentle, family-centred evaluation and long-term care for childhood kidney conditions, UTIs, swelling, and growth.',
     title: 'Pediatric Kidney Diseases Care',
     subtitle: 'Compassionate, child-friendly kidney evaluation and long-term support to protect childhood growth and lifelong renal health.',
@@ -319,7 +324,7 @@ Once the acute episode is resolved, we perform a metabolic stone work-up and pro
 
 Early symptoms in children can be subtle and easily mistaken for routine childhood illnesses. Parents should watch for morning puffiness around the eyes, swelling in the legs or tummy, pink, brown, or foamy urine, painful urination, sudden new bedwetting in an already toilet-trained child, unexplained fevers, poor appetite, persistent tiredness, or slower-than-expected height and weight growth.
 
-At Dr. Pavan's Kidney Care Clinic, children and their families are cared for in a calm, unhurried setting. Evaluation begins with a careful review of prenatal ultrasound records, growth charts, blood pressure (using child-appropriate cuffs), gentle urine and blood testing, and radiation-free kidney ultrasonography.
+At Dr. Pavan Kidney Care, children and their families are cared for in a calm, unhurried setting. Evaluation begins with a careful review of prenatal ultrasound records, growth charts, blood pressure (using child-appropriate cuffs), gentle urine and blood testing, and radiation-free kidney ultrasonography.
 
 Treatment focuses not only on controlling protein leakage, infections, or blood pressure, but also on safeguarding normal growth, nutrition, schooling, and emotional wellbeing — with clear, practical instructions so parents feel confident managing care at home.`,
     points: [
@@ -337,46 +342,46 @@ Treatment focuses not only on controlling protein leakage, infections, or blood 
       { question: 'When should antenatal kidney findings seen during pregnancy be checked after birth?', answer: 'If a pregnancy ultrasound noted kidney swelling (hydronephrosis) or structural differences, a postnatal ultrasound and nephrology review should be done as advised soon after delivery to ensure healthy urine flow.' },
     ],
     accent: '#FB6603',
-    image: null,
-    alt: 'Pediatric kidney diseases family-centred care visual',
-    suggestedFile: '/images/pediatric-kidney-diseases.png',
+    image: '/images/pediatric-kidney-care.png',
+    alt: 'Pediatric kidney care illustration for children and families',
+    suggestedFile: '/images/pediatric-kidney-care.png',
   },
 
   dialysis: {
     slug: 'dialysis',
     category: 'clinical',
-    badge: 'Dialysis Support',
+    badge: 'Dialysis Care',
     cardTitle: 'Dialysis Care',
-    cardDesc: 'Precision haemodialysis and peritoneal dialysis support with vascular access planning in a calm clinical setting.',
+    cardDesc: 'In-centre & doorstep home haemodialysis with portable RO machines, peritoneal dialysis, and 24/7/365 emergency support.',
     title: 'Dialysis Care',
-    subtitle: 'Haemodialysis and peritoneal dialysis managed with clinical precision, comfort, and continuity.',
-    seoTitle: 'Dialysis Care (Haemodialysis & Peritoneal Dialysis) in Vijayawada & Poranki',
-    metaDescription: 'Safe, comfortable haemodialysis and peritoneal dialysis management, AV fistula planning, and adequacy monitoring at Dr. Pavan Kidney Care Centre, Poranki, Vijayawada.',
-    intro: `When the kidneys can no longer adequately filter waste products and excess fluid from the blood, dialysis serves as a vital, life-sustaining treatment that restores chemical balance and relieves symptoms such as breathlessness, swelling, nausea, and fatigue. At Dr. Pavan's Kidney Care Clinic, dialysis is delivered as a carefully planned, dignified programme designed around patient safety and everyday quality of life.
+    subtitle: 'In-centre haemodialysis, doorstep home haemodialysis, and peritoneal dialysis managed with clinical precision, comfort, and continuity.',
+    seoTitle: 'Dialysis Care & Home Haemodialysis in Vijayawada & Poranki',
+    metaDescription: 'Safe in-centre haemodialysis, doorstep home haemodialysis in Vijayawada with portable RO machines, peritoneal dialysis, and 24/7 emergency care at Dr. Pavan Kidney Care.',
+    intro: `When the kidneys can no longer adequately filter waste products and excess fluid from the blood, dialysis serves as a vital, life-sustaining treatment that restores chemical balance and relieves symptoms such as breathlessness, swelling, nausea, and fatigue. At Dr. Pavan Kidney Care, dialysis is delivered as a carefully planned, dignified programme designed around patient safety and everyday quality of life.
 
-We support both in-centre haemodialysis — where blood is gently filtered through a modern dialysis machine — and peritoneal dialysis (CAPD and APD), which allows qualified patients to perform gentle fluid exchanges at home using the abdomen's natural lining. Every patient is guided individually to choose the modality that best suits their clinical condition, home environment, and work or travel needs.
+With our dedicated dialysis programme serving patients from Vijayawada, Machilipatnam, and surrounding regions, we have now expanded our haemodialysis support right to your doorstep — introducing Home Dialysis in Vijayawada. With our portable RO (reverse osmosis) water purification systems and portable dialysis machines, eligible patients can undergo haemodialysis in the comfort and privacy of their own home — enjoying flexible scheduling that suits their lifestyle, strict hygienic standards, no hospital rush or waiting, less travel stress, and more quality time with family, all backed by 24/7 / 365 dialysis emergency care (Dialysis Helpline: 7842 930 155; Appointments: 7842 907 155, 7842 908 155).
 
-Since expanding our dedicated dialysis programme in 2024 and our Poranki centre in 2026, patients from Vijayawada, Machilipatnam, and surrounding rural districts receive attentive scheduling, strict infection-control standards, and continuous monitoring during every session.
+Alongside doorstep home haemodialysis, we continue to support both in-centre haemodialysis at our Poranki and Machilipatnam centres and peritoneal dialysis (CAPD and APD). Every patient is guided individually to choose the modality that best suits their clinical condition, home environment, and work or travel needs.
 
 Beyond the dialysis chair, Dr. Pavan Kumar oversees timely vascular access planning (such as AV fistula creation), regular dialysis adequacy (Kt/V) checks, anaemia and bone-mineral control, and practical nutrition plans so dialysis patients stay stronger and more active.`,
     points: [
+      { title: 'Home Haemodialysis (Portable RO & Machine)', detail: 'Doorstep haemodialysis in Vijayawada with portable RO and dialysis equipment — comfort at home, flexible scheduling, private hygienic care, no hospital rush, and less travel stress.' },
       { title: 'In-Centre Haemodialysis', detail: 'Structured sessions with close monitoring of blood pressure, fluid removal, and comfort throughout treatment.' },
-      { title: 'Peritoneal Dialysis (CAPD / APD)', detail: 'Home-based dialysis training, catheter care guidance, and ongoing remote and clinic supervision.' },
-      { title: 'Vascular Access Planning', detail: 'Timely AV fistula evaluation, preservation guidance, and surveillance to ensure reliable long-term access.' },
-      { title: 'Dialysis Adequacy (Kt/V) Checks', detail: 'Regular clearance and lab assessments to ensure every patient receives sufficient, effective dialysis.' },
-      { title: 'Anaemia & Bone Health Support', detail: 'Targeted management of haemoglobin, iron, calcium, phosphate, and vitamin D levels.' },
-      { title: 'Practical Dialysis Nutrition', detail: 'Clear daily guidance on protein adequacy, safe fluid limits, and controlling potassium and phosphorus.' },
+      { title: 'Peritoneal Dialysis (CAPD / APD)', detail: 'Home-based dialysis training, catheter care guidance, and ongoing remote and centre supervision.' },
+      { title: '24/7 / 365 Dialysis Emergency Care', detail: 'Round-the-clock emergency dialysis support (Dialysis: 7842 930 155 · Appointments: 7842 907 155, 7842 908 155).' },
+      { title: 'Vascular Access & Adequacy (Kt/V)', detail: 'Timely AV fistula evaluation, surveillance, and regular clearance assessments for effective dialysis.' },
+      { title: 'Anaemia, Bone & Nutrition Support', detail: 'Targeted haemoglobin and mineral control with clear daily guidance on fluids, protein, potassium, and phosphorus.' },
     ],
     faqs: [
-      { question: 'What is the difference between haemodialysis and peritoneal dialysis?', answer: 'Haemodialysis filters blood through a machine at a clinic typically three times a week, while peritoneal dialysis uses a soft abdominal catheter and sterile fluid exchanges performed daily at home.' },
-      { question: 'Is dialysis painful?', answer: 'Dialysis itself is not painful. If you use an AV fistula for haemodialysis, you may feel brief needle-insertion discomfort at the start of a session, which can be eased with numbing cream.' },
-      { question: 'Can a person work, travel, and live an active life on dialysis?', answer: 'Yes. With steady dialysis adequacy, proper nutrition, fluid discipline, and scheduled sessions, many patients continue working, spending time with family, and travelling with advance planning.' },
+      { question: 'How does Home Haemodialysis in Vijayawada work?', answer: 'Our team brings portable RO (reverse osmosis) water purification and dialysis machines directly to your home, delivering personalised, hygienic haemodialysis without hospital queues, waiting, or travel stress — giving you flexible scheduling and more quality time with family.' },
+      { question: 'What is the difference between haemodialysis and peritoneal dialysis?', answer: 'Haemodialysis filters blood through a dialysis machine (either at our centre or via our doorstep home haemodialysis service with portable RO), while peritoneal dialysis uses a soft abdominal catheter and sterile fluid exchanges performed daily at home.' },
+      { question: 'Is 24/7 emergency dialysis support available, and how do I book?', answer: 'Yes — 24/7 / 365 dialysis emergency support is available. For dialysis enquiries call 7842 930 155, and for appointments call 7842 907 155 or 7842 908 155 (13-204, Beside SonoVision, Poranki, Vijayawada).' },
       { question: 'Why is early AV fistula creation recommended before starting haemodialysis?', answer: 'An AV fistula takes several weeks to mature so it can safely handle dialysis blood flow and carries far lower infection risk than temporary neck catheters.' },
     ],
     accent: '#A35E5D',
-    image: '/images/Dialysis%20Support.png',
-    alt: 'Modern hemodialysis machine used for kidney dialysis treatment',
-    suggestedFile: '/images/Dialysis Support.png',
+    image: '/images/dialysis-care.jpg',
+    alt: 'Modern hemodialysis care with patient and specialist monitoring',
+    suggestedFile: '/images/dialysis-care.jpg',
   },
 
   transplant: {
@@ -395,7 +400,7 @@ Before transplantation, both recipient and potential living donor undergo rigoro
 
 After transplant surgery, the body's immune system naturally views the donated kidney as foreign tissue, making daily anti-rejection (immunosuppressive) medications essential for as long as the transplanted kidney functions. Balancing enough immunosuppression to prevent rejection while avoiding infections, high blood pressure, high cholesterol, or post-transplant diabetes requires experienced nephrology oversight.
 
-At Dr. Pavan's Kidney Care Clinic, Dr. Pavan Kumar provides dedicated pre-transplant work-up and structured post-transplant follow-up right in Poranki and Machilipatnam — so transplant recipients from across Andhra Pradesh do not have to travel long distances for routine drug-level checks, rejection surveillance, and lifelong graft protection.`,
+At Dr. Pavan Kidney Care, Dr. Pavan Kumar provides dedicated pre-transplant work-up and structured post-transplant follow-up right in Poranki and Machilipatnam — so transplant recipients from across Andhra Pradesh do not have to travel long distances for routine drug-level checks, rejection surveillance, and lifelong graft protection.`,
     points: [
       { title: 'Pre-Transplant Recipient Work-Up', detail: 'Comprehensive fitness, cardiac, infection, and immunological readiness evaluation ahead of transplant surgery.' },
       { title: 'Living & Deceased Donor Guidance', detail: 'Clear education on compatible living-donor evaluation, pre-emptive transplant timing, and waiting-list protocols.' },
@@ -411,9 +416,9 @@ At Dr. Pavan's Kidney Care Clinic, Dr. Pavan Kumar provides dedicated pre-transp
       { question: 'What warning signs require urgent contact after a kidney transplant?', answer: 'Contact your nephrologist right away if you develop a fever, pain or tenderness over the transplanted kidney, a sudden drop in urine output, rapid weight gain/swelling, or rising blood pressure.' },
     ],
     accent: '#710908',
-    image: null,
-    alt: 'Kidney transplantation evaluation and post-transplant follow-up visual',
-    suggestedFile: '/images/kidney-transplant.png',
+    image: '/images/kidney-transplantation.png',
+    alt: 'Kidney transplantation diagram showing damaged kidneys, transplanted kidney, and bladder',
+    suggestedFile: '/images/kidney-transplantation.png',
   },
 
   /* ════════════════════════════════════════════════════════════════════
@@ -426,9 +431,9 @@ At Dr. Pavan's Kidney Care Clinic, Dr. Pavan Kumar provides dedicated pre-transp
     cardTitle: 'CT (Computed Tomography) Scan',
     cardDesc: 'High-resolution cross-sectional imaging for detailed assessment of kidneys, urinary tract, and abdomen.',
     title: 'CT Scan: Detailed Cross-Sectional Imaging for Informed Clinical Decisions',
-    subtitle: 'CT imaging provides detailed cross-sectional views of internal organs and structures, supporting accurate assessment of kidney-related and abdominal conditions. At Dr. Pavan\'s Kidney Care Clinic, CT scans are recommended only when clinically appropriate and interpreted in the context of your complete medical history.',
+    subtitle: 'CT imaging provides detailed cross-sectional views of internal organs and structures, supporting accurate assessment of kidney-related and abdominal conditions. At Dr. Pavan Kidney Care, CT scans are recommended only when clinically appropriate and interpreted in the context of your complete medical history.',
     seoTitle: 'CT Scan Services in Vijayawada & Poranki',
-    metaDescription: 'CT imaging at Dr. Pavan\'s Kidney Care Clinic supports detailed evaluation of kidneys, abdomen, and related structures through cross-sectional imaging guided by clinical need.',
+    metaDescription: 'CT imaging at Dr. Pavan Kidney Care supports detailed evaluation of kidneys, abdomen, and related structures through cross-sectional imaging guided by clinical need.',
     intro: `A CT, or Computed Tomography, scan is an advanced imaging examination that uses X-ray technology and computer processing to create detailed cross-sectional images of the body. Unlike a standard X-ray, which produces a single flat image, a CT scan captures multiple image "slices" that allow doctors to examine organs, blood vessels, bones, and soft tissues from different angles.
 
 In kidney care, CT imaging may be used to assess structural abnormalities, kidney stones, blockages, cysts, masses, infections, trauma-related concerns, and certain vascular conditions. It can also support the evaluation of abdominal organs and urinary-tract structures when clinical symptoms or initial investigations require a more detailed view. CT is particularly useful because it can identify disease or injury across multiple regions of the body with greater anatomical detail than conventional X-ray imaging.
@@ -437,7 +442,7 @@ A CT scan may be advised when a patient presents with persistent or unexplained 
 
 One of the key advantages of CT imaging is speed and diagnostic detail. The examination is non-invasive and painless, and the resulting images can help doctors identify the location, size, and nature of an abnormality more precisely. This supports treatment planning, follow-up assessment, and timely clinical decision-making.
 
-Because CT uses ionising radiation, it is recommended only when the expected clinical benefit outweighs the exposure. At Dr. Pavan's Kidney Care Clinic, imaging decisions are made responsibly, with attention to appropriate indications, patient safety, and the need to avoid unnecessary repeat scans. Depending on the examination, contrast may be used to improve visibility of certain structures; this will be explained before the scan, along with any preparation requirements and safety considerations.`,
+Because CT uses ionising radiation, it is recommended only when the expected clinical benefit outweighs the exposure. At Dr. Pavan Kidney Care, imaging decisions are made responsibly, with attention to appropriate indications, patient safety, and the need to avoid unnecessary repeat scans. Depending on the examination, contrast may be used to improve visibility of certain structures; this will be explained before the scan, along with any preparation requirements and safety considerations.`,
     points: [
       { title: 'Kidney & Urinary Tract Assessment', detail: 'Detailed evaluation of kidney stones, blockages, cysts, masses, and structural abnormalities across the urinary system.' },
       { title: 'Abdominal Cross-Sectional Imaging', detail: 'Multi-slice imaging of abdominal organs with greater anatomical detail than conventional X-ray.' },
@@ -467,7 +472,7 @@ Because CT uses ionising radiation, it is recommended only when the expected cli
     title: 'Ultrasound Imaging: Clear Answers Without Radiation',
     subtitle: 'Ultrasonography uses sound waves to create real-time images of internal organs and tissues. It is a safe, non-invasive imaging method commonly used to assess the kidneys, urinary tract, abdomen, and related structures.',
     seoTitle: 'USG / Ultrasound Scan Services in Vijayawada & Poranki',
-    metaDescription: 'Ultrasound imaging for kidney, urinary tract, abdominal, and soft-tissue evaluation at Dr. Pavan\'s Kidney Care Clinic, Vijayawada.',
+    metaDescription: 'Ultrasound imaging for kidney, urinary tract, abdominal, and soft-tissue evaluation at Dr. Pavan Kidney Care, Vijayawada.',
     intro: `Ultrasonography, commonly known as USG or ultrasound scanning, is a non-invasive imaging technique that uses high-frequency sound waves to produce real-time images of organs, tissues, and fluid-filled structures. A small handheld device called a transducer sends sound waves into the body; the returning echoes are processed to create images on a monitor. Because it does not use ionising radiation, ultrasound is widely used for repeated assessments and for patients who require a radiation-free imaging option.
 
 In nephrology and kidney care, ultrasound is frequently used to evaluate kidney size, shape, and position; identify cysts, stones, swelling, or structural abnormalities; assess urinary-tract obstruction; and monitor known kidney conditions over time. It can also support evaluation of the bladder, prostate-related concerns in appropriate cases, abdominal organs, and fluid collections when clinically relevant.
@@ -476,7 +481,7 @@ An ultrasound scan may be recommended for symptoms such as flank or abdominal pa
 
 The main advantages of ultrasound are safety, accessibility, real-time imaging, and patient comfort. The procedure is generally painless, does not require ionising radiation, and can often be completed quickly. For many kidney and abdominal concerns, ultrasound provides valuable initial information that helps the nephrologist decide whether further imaging, laboratory testing, or specialist intervention is required.
 
-At Dr. Pavan's Kidney Care Clinic, ultrasound findings are interpreted alongside your symptoms, medical history, blood tests, urine reports, and prior imaging. This integrated approach helps ensure that imaging is not viewed in isolation, but becomes part of a clear, clinically meaningful diagnosis and treatment plan. Depending on the area being examined, you may be asked to follow simple preparation instructions, such as maintaining a full bladder for certain urinary-tract assessments.`,
+At Dr. Pavan Kidney Care, ultrasound findings are interpreted alongside your symptoms, medical history, blood tests, urine reports, and prior imaging. This integrated approach helps ensure that imaging is not viewed in isolation, but becomes part of a clear, clinically meaningful diagnosis and treatment plan. Depending on the area being examined, you may be asked to follow simple preparation instructions, such as maintaining a full bladder for certain urinary-tract assessments.`,
     points: [
       { title: 'Kidney Assessment', detail: 'Evaluate kidney size, shape, position, cysts, stones, swelling, and structural abnormalities in real time.' },
       { title: 'Urinary Tract Evaluation', detail: 'Assess obstruction, bladder concerns, and prostate-related issues where clinically relevant.' },
@@ -506,7 +511,7 @@ At Dr. Pavan's Kidney Care Clinic, ultrasound findings are interpreted alongside
     title: 'Digital X-ray: Fast, Reliable Imaging for Essential Diagnosis',
     subtitle: 'Digital X-ray imaging provides quick visual assessment of bones, chest structures, and selected abdominal or urinary-tract concerns. It remains an essential first-line diagnostic tool when a rapid, accessible evaluation is required.',
     seoTitle: 'Digital X-ray Services in Vijayawada & Poranki',
-    metaDescription: 'Digital X-ray imaging for quick assessment of bones, chest, abdomen, and urinary-tract-related concerns at Dr. Pavan\'s Kidney Care Clinic.',
+    metaDescription: 'Digital X-ray imaging for quick assessment of bones, chest, abdomen, and urinary-tract-related concerns at Dr. Pavan Kidney Care.',
     intro: `Digital X-ray, or digital radiography, is an imaging technique that uses a controlled amount of X-ray radiation to create images of the internal structures of the body. It is commonly used to assess bones, joints, the chest, and selected abdominal or urinary-tract-related concerns. Unlike conventional film-based radiography, digital systems capture images electronically, allowing efficient review, storage, and sharing of reports.
 
 In a kidney-care setting, an X-ray may be used as part of the initial assessment for certain urinary-tract concerns, abdominal symptoms, or musculoskeletal complaints. It can help identify structural abnormalities, foreign objects, and certain forms of damage or anatomical variation. However, X-ray findings are always interpreted alongside clinical symptoms and, where necessary, followed by ultrasound, CT, or laboratory investigations for a more complete assessment.
@@ -515,7 +520,7 @@ A digital X-ray may be advised for persistent back or flank pain, suspected bone
 
 The primary advantages of digital X-ray are speed, convenience, and diagnostic usefulness. The examination is painless, typically completed quickly, and produces digital images that can be reviewed by the treating doctor and retained for future comparison.
 
-At Dr. Pavan's Kidney Care Clinic, X-ray imaging is recommended judiciously, with attention to clinical indication and radiation safety. Our team explains the purpose of the scan, any preparation required, and how the findings will contribute to your overall diagnosis and treatment plan. Digital imaging also makes it easier to maintain a record of your reports for continuity of care.`,
+At Dr. Pavan Kidney Care, X-ray imaging is recommended judiciously, with attention to clinical indication and radiation safety. Our team explains the purpose of the scan, any preparation required, and how the findings will contribute to your overall diagnosis and treatment plan. Digital imaging also makes it easier to maintain a record of your reports for continuity of care.`,
     points: [
       { title: 'Quick Initial Assessment', detail: 'Fast, non-invasive imaging when a rapid first-line evaluation is needed for bones, chest, or abdominal concerns.' },
       { title: 'Digital Image Capture', detail: 'Electronic capture allows efficient review, storage, and sharing — replacing conventional film-based systems.' },
@@ -545,7 +550,7 @@ At Dr. Pavan's Kidney Care Clinic, X-ray imaging is recommended judiciously, wit
     title: 'Advanced Hormone Assays for Clearer Clinical Answers',
     subtitle: 'Hormones influence metabolism, blood pressure, fluid balance, energy levels, and kidney health. Advanced hormone assays provide precise laboratory insights that support accurate diagnosis, monitoring, and personalised treatment planning.',
     seoTitle: 'Advanced Hormone Assays in Vijayawada & Poranki',
-    metaDescription: 'Advanced hormone testing for thyroid, metabolic, adrenal, and kidney-related endocrine evaluation at Dr. Pavan\'s Kidney Care Clinic, Vijayawada.',
+    metaDescription: 'Advanced hormone testing for thyroid, metabolic, adrenal, and kidney-related endocrine evaluation at Dr. Pavan Kidney Care, Vijayawada.',
     intro: `Hormones are chemical messengers produced by glands such as the thyroid, adrenal glands, pancreas, and kidneys. They regulate essential functions including metabolism, blood pressure, fluid and electrolyte balance, growth, energy levels, and the body's response to stress. When hormone levels become too high or too low, symptoms may be subtle at first but can significantly affect overall health and disease progression.
 
 Advanced hormone assays are specialised laboratory tests that measure the levels of specific hormones or related markers in blood, urine, or other samples. In kidney and metabolic care, hormone testing may be used to evaluate thyroid function, adrenal disorders, electrolyte and blood-pressure abnormalities, diabetes-related metabolic concerns, and certain kidney-related endocrine imbalances. Accurate hormone assessment helps clinicians understand not only whether a hormone is abnormal, but also how it may be contributing to a patient's broader clinical picture.
@@ -554,7 +559,7 @@ These tests may be recommended for symptoms such as unexplained fatigue, weight 
 
 The advantage of advanced hormone assays lies in their ability to provide objective, measurable information. Rather than relying only on symptoms, clinicians can use laboratory values to confirm or rule out suspected conditions, assess severity, guide medication decisions, and monitor treatment response. When interpreted alongside kidney-function tests, imaging, and clinical examination, hormone assays help create a more complete and personalised care plan.
 
-At Dr. Pavan's Kidney Care Clinic, hormone testing is recommended based on individual clinical need — not as a routine, one-size-fits-all panel. Your doctor will explain which tests are relevant, why they are being advised, and how the results will influence your treatment or follow-up plan. Because hormone levels can vary with time of day, medication use, stress, illness, and other factors, appropriate test timing and clinical interpretation are essential for reliable results.`,
+At Dr. Pavan Kidney Care, hormone testing is recommended based on individual clinical need — not as a routine, one-size-fits-all panel. Your doctor will explain which tests are relevant, why they are being advised, and how the results will influence your treatment or follow-up plan. Because hormone levels can vary with time of day, medication use, stress, illness, and other factors, appropriate test timing and clinical interpretation are essential for reliable results.`,
     points: [
       { title: 'Thyroid Function Testing', detail: 'Evaluation of thyroid hormones to assess hypo- or hyperthyroidism and their impact on metabolism and kidney health.' },
       { title: 'Adrenal & Cortisol Assessment', detail: 'Testing for adrenal disorders that can affect blood pressure, electrolyte balance, and overall kidney function.' },
@@ -629,7 +634,7 @@ Every patient receives unhurried explanations of lab trends, safe medication rev
     metaDescription: 'Coordinated urology evaluation for kidney stones, urinary tract obstruction, prostate enlargement, and structural urinary conditions at Dr. Pavan Kidney Care Centre.',
     intro: `Urology focuses on the structural, mechanical, and surgical health of the urinary tract — encompassing the kidneys, ureters, bladder, and urethra — as well as male reproductive health. Whenever urine flow is physically obstructed by a stone, stricture, enlarged prostate, or anatomical condition, timely urological care helps relieve pain, restore drainage, and protect the kidneys from back-pressure damage.
 
-At Dr. Pavan's Kidney Care Clinic, nephrology and urology work hand in hand. When diagnostic ultrasound, CT KUB, or X-ray reveals an obstructing kidney stone, hydronephrosis (kidney swelling from blocked urine flow), urinary retention, or structural urinary abnormalities, patients receive coordinated urological assessment without fragmented care.
+At Dr. Pavan Kidney Care, nephrology and urology work hand in hand. When diagnostic ultrasound, CT KUB, or X-ray reveals an obstructing kidney stone, hydronephrosis (kidney swelling from blocked urine flow), urinary retention, or structural urinary abnormalities, patients receive coordinated urological assessment without fragmented care.
 
 Our integrated workflow bridges procedural resolution with long-term medical kidney protection: after urological stone removal or obstruction relief, nephrology evaluation helps uncover metabolic triggers and prevents future stones or infection-related kidney injury.`,
     points: [
@@ -703,7 +708,7 @@ General Medicine also plays a central role in preventive screening and medicatio
 
 In kidney care, surgical coordination is particularly important for creating and maintaining dialysis access — such as arteriovenous (AV) fistulas, AV grafts, and peritoneal dialysis (CAPD) catheters — as well as evaluating abdominal complaints, hernias, gallbladder or soft-tissue issues, and collaborating within multidisciplinary kidney transplant teams.
 
-At Dr. Pavan's Kidney Care Clinic, General Surgery works closely with Nephrology to ensure peri-operative safety: optimising blood pressure, electrolytes, anaemia, and medication timing before any procedure, and providing attentive post-operative medical follow-up afterward.`,
+At Dr. Pavan Kidney Care, General Surgery works closely with Nephrology to ensure peri-operative safety: optimising blood pressure, electrolytes, anaemia, and medication timing before any procedure, and providing attentive post-operative medical follow-up afterward.`,
     points: [
       { title: 'Dialysis Access Coordination', detail: 'Timely surgical planning for AV fistulas, grafts, and peritoneal dialysis catheter placement.' },
       { title: 'Kidney-Safe Surgical Clearance', detail: 'Pre-operative optimisation of fluid status, potassium, haemoglobin, and blood pressure for CKD and dialysis patients.' },
@@ -722,6 +727,78 @@ At Dr. Pavan's Kidney Care Clinic, General Surgery works closely with Nephrology
     image: '/images/specialty-general-surgery.png',
     alt: 'General surgery multidisciplinary support visual',
     suggestedFile: '/images/specialty-general-surgery.png',
+  },
+
+  ophthalmology: {
+    slug: 'ophthalmology',
+    category: 'specialty',
+    iconKey: 'Eye',
+    badge: 'Core Specialty',
+    cardTitle: 'Ophthalmology',
+    cardDesc: 'Retinal screening and microvascular eye care protecting vision alongside diabetic and hypertensive kidney health.',
+    title: 'Ophthalmology: Retinal & Microvascular Eye Care',
+    subtitle: 'Integrated diabetic and hypertensive eye screening to protect vision along the shared renal–retinal microvascular pathway.',
+    seoTitle: 'Ophthalmology & Diabetic/Hypertensive Eye Care in Vijayawada & Poranki',
+    metaDescription: 'Coordinated ophthalmology evaluation for diabetic retinopathy, hypertensive retinopathy, and kidney-linked eye health at Dr. Pavan Kidney Care, Poranki, Vijayawada.',
+    intro: `The eyes and the kidneys share a uniquely sensitive network of microscopic blood vessels. Because the tiny capillaries of the retina and the kidney's filtering units (glomeruli) respond similarly to high blood sugar and elevated blood pressure, retinal examination often acts as a direct window into systemic vascular and kidney health — a connection known medically as the renal–retinal axis.
+
+Patients living with diabetes, chronic hypertension, or Chronic Kidney Disease (CKD) face an elevated risk of silent retinal changes such as diabetic retinopathy, diabetic macular oedema, and hypertensive retinopathy. Even when day-to-day vision feels completely clear, subtle microaneurysms, fluid leakage, or arteriolar narrowing can already be developing in the back of the eye.
+
+Through coordinated Ophthalmology care at Dr. Pavan Kidney Care, patients receive timely dilated fundus examinations, retinal imaging referrals (including Optical Coherence Tomography when indicated), and seamless communication between eye specialists and nephrologists. Treating blood sugar, blood pressure, and retinal findings together helps preserve both sight and long-term kidney function.`,
+    points: [
+      { title: 'Diabetic Retinopathy Screening', detail: 'Routine dilated eye exams and retinal monitoring to detect early microvascular leakage before vision blurs.' },
+      { title: 'Hypertensive Retinopathy Care', detail: 'Assessing retinal blood-vessel narrowing and pressure-related eye changes linked to renal hypertension.' },
+      { title: 'Macular Oedema Coordination', detail: 'Timely specialist referral for OCT imaging, anti-VEGF therapy, or laser treatment when fluid threatens central vision.' },
+      { title: 'Renal–Retinal Risk Assessment', detail: 'Linking retinal findings with eGFR and urine albumin trends to guide tighter kidney and metabolic protection.' },
+      { title: 'Cataract & Steroid Monitoring', detail: 'Regular eye pressure and lens checks for transplant recipients or nephrotic syndrome patients on long-term steroids.' },
+      { title: 'Preventive Annual Eye Reviews', detail: 'Structured yearly screening schedules tailored for patients with diabetes, hypertension, and CKD.' },
+    ],
+    faqs: [
+      { question: 'Why are eye exams important for patients with kidney disease?', answer: 'Diabetes and high blood pressure damage small blood vessels in both the kidneys and the eyes at the same time. A dilated eye exam helps detect retinal changes early and reflects how well systemic blood vessels are protected.' },
+      { question: 'Should I get an eye check even if my vision feels normal?', answer: 'Yes. Early diabetic and hypertensive retinopathy rarely affect central vision at first. Routine dilated exams catch treatable changes well before permanent vision loss occurs.' },
+      { question: 'Can kidney medications or steroids affect eye health?', answer: 'Long-term corticosteroids used in nephrotic syndrome or after kidney transplantation can raise the risk of cataracts or elevated eye pressure, making periodic ophthalmic checks especially valuable.' },
+      { question: 'How often should people with diabetes or CKD have a retinal exam?', answer: 'Most guidelines recommend a comprehensive dilated eye examination at least once a year, or more frequently if retinopathy or macular changes are already present.' },
+    ],
+    accent: '#FB6603',
+    image: '/images/specialty-ophthalmology.png',
+    alt: 'Ophthalmology retinal and microvascular kidney-eye care visual',
+    suggestedFile: '/images/specialty-ophthalmology.png',
+  },
+
+  'vascular-surgery': {
+    slug: 'vascular-surgery',
+    category: 'specialty',
+    iconKey: 'Workflow',
+    badge: 'Core Specialty',
+    cardTitle: 'Vascular Surgery',
+    cardDesc: 'Specialist AV fistula creation, vein mapping, and dialysis vascular access preservation for long-term care.',
+    title: 'Vascular Surgery: Dialysis Access & Vascular Care',
+    subtitle: 'Precision vascular access creation, vein mapping, and ongoing access preservation supporting reliable haemodialysis.',
+    seoTitle: 'Vascular Surgery & AV Fistula Access Care in Vijayawada & Poranki',
+    metaDescription: 'Coordinated Vascular Surgery for AV fistula creation, AV grafts, ultrasound vein mapping, and dialysis access salvage at Dr. Pavan Kidney Care, Vijayawada.',
+    intro: `For patients approaching or receiving haemodialysis, a dependable vascular access is quite literally a lifeline — providing safe, high-flow access so blood can be filtered smoothly during every dialysis session. Establishing and preserving that access requires close teamwork between nephrology and vascular surgery well before dialysis begins.
+
+An arteriovenous (AV) fistula — created surgically by connecting a native artery directly to a nearby vein, usually in the non-dominant forearm — is the gold standard for long-term haemodialysis because it offers the lowest risk of infection, lowest clotting rate, and longest durability. Because a new AV fistula typically requires 4 to 6 weeks (or slightly longer) to mature and strengthen, early referral during CKD Stages 4–5 helps patients avoid temporary neck catheters.
+
+When native veins are too small or fragile, vascular surgery can evaluate for an AV graft or place a tunneled central venous catheter as a temporary bridge. Beyond creation, coordinated vascular surveillance using physical exam and Doppler ultrasound catches narrowing (stenosis) or low flow early so minimally invasive procedures such as balloon angioplasty can keep the access working reliably.`,
+    points: [
+      { title: 'AV Fistula Creation', detail: 'Gold-standard native artery-to-vein surgical connection designed for durable, low-infection haemodialysis access.' },
+      { title: 'Pre-Surgical Vein Mapping', detail: 'Targeted Doppler ultrasound assessment to select the healthiest arm vessels before surgery.' },
+      { title: 'AV Graft & Bridge Catheters', detail: 'Alternative prosthetic grafts and tunneled venous catheters when native veins cannot support a fistula.' },
+      { title: 'Access Surveillance & Salvage', detail: 'Early detection of narrowing, weak thrill, or clotting with timely intervention to preserve fistula longevity.' },
+      { title: 'Arm & Vein Preservation', detail: 'Clear clinical protocols protecting arm veins from unnecessary IV lines and blood draws before access surgery.' },
+      { title: 'Daily Fistula Care Education', detail: 'Practical patient training on checking the daily thrill, protecting the access arm, and spotting infection warning signs.' },
+    ],
+    faqs: [
+      { question: 'Why is an AV fistula preferred over a dialysis catheter?', answer: 'An AV fistula uses your own blood vessels, heals cleanly, provides strong blood flow, lasts longer, and carries a far lower risk of serious bloodstream infections or clotting than temporary neck or chest catheters.' },
+      { question: 'When should an AV fistula be planned?', answer: 'Ideally during advanced CKD (Stages 4–5) several weeks or months before dialysis is expected to start, giving the fistula 4 to 6 weeks or more to mature properly.' },
+      { question: 'How do I check and protect my AV fistula at home?', answer: 'Feel gently over the fistula each day for its steady vibration ("thrill"), keep the skin clean, avoid tight watches or heavy lifting on that arm, and never allow blood pressure cuffs, blood draws, or IV lines on the access arm.' },
+      { question: 'When should I contact my doctor urgently about my vascular access?', answer: 'Seek immediate review if the vibration (thrill) stops or weakens noticeably, if you see redness, warmth, swelling, or pus, if you develop fever, or if your hand feels unusually cold or numb.' },
+    ],
+    accent: '#A35E5D',
+    image: '/images/specialty-vascular-surgery.jpg',
+    alt: 'Vascular surgery artery and vascular graft restoration diagram',
+    suggestedFile: '/images/specialty-vascular-surgery.jpg',
   },
 }
 

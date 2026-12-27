@@ -5,25 +5,25 @@ const contactCards = [
   {
     icon: Phone,
     title: 'Call Us',
-    lines: ['+91 98765 43210'],
-    href: 'tel:+919876543210',
+    lines: ['+91 7842 907 155', '+91 7842 908 155'],
+    href: 'tel:+917842907155',
   },
   {
     icon: Mail,
     title: 'Email Us',
-    lines: ['info@drpavankidneycare.com'],
-    href: 'mailto:info@drpavankidneycare.com',
+    lines: ['customercare@drpavankidneycare.com'],
+    href: 'mailto:customercare@drpavankidneycare.com',
   },
   {
     icon: MapPin,
     title: 'Visit Us',
-    lines: ['Door no: 13-204, beside Sono Vision', 'T V R Colony, Poranki', 'Vijayawada, Andhra Pradesh 521137'],
+    lines: ['Door no: 13-204, Beside Sono Vision', 'Poranki', 'Vijayawada, Andhra Pradesh 521137'],
     href: 'https://maps.google.com/?q=Door+no+13-204+beside+Sono+Vision+T+V+R+Colony+Poranki+Vijayawada+Andhra+Pradesh+521137',
   },
   {
     icon: Clock,
     title: 'Working Hours',
-    lines: ['Mon – Sat: 9:00 AM – 7:00 PM', 'Sunday: Closed'],
+    lines: ['Mon-Sun : 24/7 (Emergency Dialysis)'],
     href: null,
   },
 ]
@@ -47,14 +47,14 @@ export default function ContactSection() {
         {/* Heading */}
         <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }} transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-          className="max-w-2xl mx-auto text-center mb-16">
+          className="max-w-2xl mx-auto text-center mb-12 sm:mb-16">
           <p className="mb-3 font-bold" style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#FB6603' }}>
             Get in Touch
           </p>
-          <h2 className="font-display font-bold leading-tight mb-5" style={{ fontSize: 48, color: '#710908' }}>
+          <h2 className="font-display font-bold leading-tight mb-4 sm:mb-5 text-3xl sm:text-4xl lg:text-5xl text-[#710908]">
             We're Here to Help
           </h2>
-          <p className="leading-relaxed" style={{ fontSize: 18, color: '#A35E5D' }}>
+          <p className="leading-relaxed text-base sm:text-lg text-[#A35E5D]">
             Whether you need a second opinion, long-term management, or immediate care, our team is ready to guide your kidney care journey.
           </p>
         </motion.div>
@@ -84,7 +84,7 @@ export default function ContactSection() {
                   </div>
                   <p className="font-bold mb-3" style={{ fontSize: 15, color: '#710908' }}>{title}</p>
                   {lines.map((line) => (
-                    <p key={line} style={{ fontSize: 14, color: '#A35E5D', lineHeight: 1.6 }}>{line}</p>
+                    <p key={line} style={{ fontSize: 15, color: '#A35E5D', lineHeight: 1.6 }}>{line}</p>
                   ))}
                 </Wrapper>
               </motion.div>
@@ -95,14 +95,12 @@ export default function ContactSection() {
         {/* Map */}
         <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }} transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-14 overflow-hidden"
-          style={{ borderRadius: 32, border: '1px solid rgba(219,171,157,0.30)', boxShadow: '0 24px 80px rgba(113,9,8,0.08)' }}>
+          className="mt-10 sm:mt-14 overflow-hidden"
+          style={{ borderRadius: 28, border: '1px solid rgba(219,171,157,0.30)', boxShadow: '0 24px 80px rgba(113,9,8,0.08)' }}>
           <iframe
             title="Centre location"
             src="https://maps.google.com/maps?q=T+V+R+Colony%2C+Poranki%2C+Vijayawada%2C+Andhra+Pradesh+521137&t=&z=15&ie=UTF8&iwloc=&output=embed"
-            width="100%"
-            height="380"
-            style={{ border: 0, display: 'block' }}
+            className="w-full h-[260px] sm:h-[340px] lg:h-[380px] border-0 block"
             allowFullScreen=""
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

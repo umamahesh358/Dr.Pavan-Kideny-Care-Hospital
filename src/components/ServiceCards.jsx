@@ -34,7 +34,7 @@ export default function ServiceCards() {
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1a0a0a]">
             Our Core <span className="gradient-text">Services</span>
           </h2>
-          <p className="text-[#4a0605]/55 mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a0605]/55 mt-4 max-w-xl mx-auto text-[15px] sm:text-base leading-relaxed">
             Focused, evidence-based kidney care — from early chronic and acute kidney management to stone prevention.
           </p>
         </motion.div>
@@ -83,7 +83,7 @@ export default function ServiceCards() {
                   >
                     {cardTitle}
                   </h3>
-                  <p className="text-sm sm:text-base leading-relaxed line-clamp-2" style={{ color: '#A35E5D' }}>
+                  <p className="text-[15px] sm:text-base leading-relaxed line-clamp-2" style={{ color: '#A35E5D' }}>
                     {cardDesc}
                   </p>
                 </div>

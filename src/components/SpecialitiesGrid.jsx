@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Activity, Stethoscope, HeartPulse, ShieldCheck, ArrowUpRight } from 'lucide-react'
+import { Activity, Stethoscope, HeartPulse, ShieldCheck, Eye, Workflow, ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SPECIALTY_SERVICES } from '../data/servicesData'
 
@@ -8,6 +8,8 @@ const ICONS = {
   Stethoscope,
   HeartPulse,
   ShieldCheck,
+  Eye,
+  Workflow,
 }
 
 const cardStyle = {
@@ -32,7 +34,7 @@ export default function SpecialitiesGrid() {
         style={{ background: 'radial-gradient(circle, #FB6603 0%, transparent 70%)' }}
       />
 
-      <div className="relative z-10 max-w-5xl mx-auto px-5 sm:px-6">
+      <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-6">
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -45,13 +47,13 @@ export default function SpecialitiesGrid() {
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 text-[#1a0a0a]">
             Our Core <span className="gradient-text">Specialties</span>
           </h2>
-          <p className="text-[#4a0605]/55 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a0605]/55 max-w-xl mx-auto text-[15px] sm:text-base leading-relaxed">
             Multidisciplinary medical and surgical departments working together under one roof for complete kidney care.
           </p>
         </motion.div>
 
-        {/* Symmetric 2x2 Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {/* Symmetric 3x2 / 2x3 Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {SPECIALTY_SERVICES.map(({ slug, iconKey, cardTitle, cardDesc, accent }, i) => {
             const Icon = ICONS[iconKey] || Activity
             return (
@@ -105,7 +107,7 @@ export default function SpecialitiesGrid() {
                     <h3 className="font-display font-bold mb-2.5 text-xl sm:text-2xl" style={{ color: '#710908' }}>
                       {cardTitle}
                     </h3>
-                    <p className="text-sm sm:text-base leading-relaxed" style={{ color: '#A35E5D' }}>
+                    <p className="text-[15px] sm:text-base leading-relaxed" style={{ color: '#A35E5D' }}>
                       {cardDesc}
                     </p>
                   </div>

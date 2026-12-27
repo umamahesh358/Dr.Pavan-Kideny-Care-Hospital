@@ -45,9 +45,9 @@ export default function IntroAnimation({ onDone }) {
           aria-label="Loading Dr. PAVAN KIDNEY CARE"
           exit={{ opacity: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } }}
           className="fixed inset-0 z-[999] flex flex-col items-center justify-center px-6"
-          style={{ background: 'linear-gradient(135deg, #2a0403 0%, #4a0605 35%, #710908 65%, #8b1110 100%)' }}
+          style={{ background: '#FFFFFF' }}
         >
-          <div className="relative" style={{ width: 440, height: 294 }}>
+          <div className="relative w-[min(86vw,440px)] aspect-[440/294]">
             {/* Hand — reveals top to bottom, like a curtain dropping */}
             <motion.img
               src="/logos/logo-hand.png"
@@ -64,7 +64,7 @@ export default function IntroAnimation({ onDone }) {
               src="/logos/logo-kidney.png"
               alt=""
               className="absolute object-contain"
-              style={{ top: '13%', left: '22.5%', width: '54%', height: '55%', filter: 'drop-shadow(0 0 18px rgba(251,102,3,0.55))' }}
+              style={{ top: '13%', left: '22.5%', width: '54%', height: '55%', filter: 'drop-shadow(0 6px 18px rgba(251,102,3,0.28))' }}
               initial={{ opacity: 0, scale: 0.6, y: -8 }}
               animate={kidneyAnimate}
               transition={kidneyTransition}
@@ -75,12 +75,12 @@ export default function IntroAnimation({ onDone }) {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.0 }}
-            className="mt-7 text-center"
+            className="mt-6 sm:mt-7 text-center"
           >
-            <p className="font-display font-bold text-white tracking-wide" style={{ fontSize: 20 }}>
+            <p className="font-display font-bold text-[#710908] tracking-wide text-lg sm:text-xl">
               Dr. PAVAN KIDNEY CARE
             </p>
-            <p className="mt-1.5 font-medium" style={{ fontSize: 11, letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.55)' }}>
+            <p className="mt-1.5 font-medium text-[11px] uppercase tracking-[0.2em] text-[#A35E5D]">
               Premium Nephrology Care
             </p>
           </motion.div>

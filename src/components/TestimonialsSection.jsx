@@ -16,7 +16,7 @@ const testimonials = [
   {
     name: 'Srinivasa Rao',
     meta: 'Age 57 · Patient',
-    review: "After years of struggling with kidney trouble, this clinic gave me proper direction. Dr. Pavan is patient, thorough, and genuinely cares. My health has improved a great deal under his care.",
+    review: "After years of struggling with kidney trouble, this centre gave me proper direction. Dr. Pavan is patient, thorough, and genuinely cares. My health has improved a great deal under his care.",
   },
   {
     name: 'Saleem',
@@ -26,7 +26,7 @@ const testimonials = [
   {
     name: 'Ameer',
     meta: 'Age 32 · Patient',
-    review: "From the very first visit I felt I was in safe hands. Dr. Pavan answered every question patiently and the follow-up care has been excellent. I highly recommend this clinic.",
+    review: "From the very first visit I felt I was in safe hands. Dr. Pavan answered every question patiently and the follow-up care has been excellent. I highly recommend this centre.",
   },
   {
     name: 'Hemanth Veeranjaneya Kumar',
@@ -36,17 +36,17 @@ const testimonials = [
   {
     name: 'Harika',
     meta: 'Age 31 · Patient',
-    review: "The attention and compassion at Dr. Pavan's clinic is something I have not seen elsewhere. My condition is well managed now and I am truly grateful for the care I received.",
+    review: "The attention and compassion at Dr. Pavan's centre is something I have not seen elsewhere. My condition is well managed now and I am truly grateful for the care I received.",
   },
   {
     name: 'Raveena',
     meta: 'Age 52 · Patient',
-    review: "Dr. Pavan treated me like family. He took time to understand my history and made a plan that actually worked. The clinic is clean, calm and very well run.",
+    review: "Dr. Pavan treated me like family. He took time to understand my history and made a plan that actually worked. The centre is clean, calm and very well run.",
   },
   {
     name: 'Venkata Lavanya',
     meta: 'Age 23 · Patient',
-    review: "Excellent doctor and a caring team. Dr. Pavan explained everything clearly and never rushed my appointments. I always leave the clinic feeling reassured and well looked after.",
+    review: "Excellent doctor and a caring team. Dr. Pavan explained everything clearly and never rushed my appointments. I always leave the centre feeling reassured and well looked after.",
   },
 ]
 
@@ -79,22 +79,22 @@ export default function TestimonialsSection() {
       <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-6">
         {/* Heading */}
         <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }} transition={{ duration: 0.65 }} className="text-center mb-12">
+          viewport={{ once: true }} transition={{ duration: 0.65 }} className="text-center mb-10 sm:mb-12">
           <p className="mb-3 font-bold" style={{ fontSize: 11, letterSpacing: '0.2em', textTransform: 'uppercase', color: '#FB6603' }}>
             Testimonials
           </p>
-          <h2 className="font-display font-bold leading-tight mb-4" style={{ fontSize: 48, color: '#710908' }}>
+          <h2 className="font-display font-bold leading-tight mb-4 text-3xl sm:text-4xl lg:text-5xl text-[#710908]">
             Patient Stories
           </h2>
-          <p style={{ fontSize: 18, color: '#A35E5D' }}>Real experiences from patients whose lives we've touched.</p>
+          <p className="text-base sm:text-lg text-[#A35E5D]">Real experiences from patients whose lives we've touched.</p>
         </motion.div>
 
         {/* Card */}
         <div className="max-w-3xl mx-auto">
-          <div style={cardStyle} className="px-8 sm:px-16 py-12 sm:py-16">
+          <div style={cardStyle} className="px-5 sm:px-12 lg:px-16 py-8 sm:py-12 lg:py-16">
             {/* Quote icon */}
-            <div className="flex justify-center mb-6">
-              <Quote size={40} style={{ color: '#FB6603', opacity: 0.20 }} />
+            <div className="flex justify-center mb-5 sm:mb-6">
+              <Quote size={36} style={{ color: '#FB6603', opacity: 0.20 }} />
             </div>
 
             <AnimatePresence mode="wait">
@@ -106,8 +106,7 @@ export default function TestimonialsSection() {
                 className="text-center"
               >
                 {/* Review */}
-                <p className="font-display leading-relaxed mb-8 mx-auto"
-                  style={{ fontSize: 19, color: '#710908', maxWidth: 768 }}>
+                <p className="font-display leading-relaxed mb-7 sm:mb-8 mx-auto text-base sm:text-lg lg:text-[19px] text-[#710908] max-w-3xl">
                   "{t.review}"
                 </p>
 
@@ -126,7 +125,7 @@ export default function TestimonialsSection() {
                   </div>
                   <div className="text-left">
                     <p className="font-bold" style={{ color: '#710908' }}>{t.name}</p>
-                    <p style={{ fontSize: 14, color: '#A35E5D' }}>{t.meta}</p>
+                    <p style={{ fontSize: 15, color: '#A35E5D' }}>{t.meta}</p>
                   </div>
                 </div>
               </motion.div>

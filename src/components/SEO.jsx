@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async'
 
-const SITE_NAME = "Dr. Pavan's Kidney Care Clinic"
+const SITE_NAME = "Dr. Pavan Kidney Care"
 const DEFAULT_IMAGE = '/images/heroImg.png'
 
 /**

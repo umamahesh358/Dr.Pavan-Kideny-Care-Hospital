@@ -9,11 +9,11 @@ const badges = [
   { label: 'DM Nephrology',  angle: 210 },
 ]
 
-function badgePosition(angleDeg, radius = 55) {
+function badgePosition(angleDeg, radius = 44) {
   const rad = (angleDeg * Math.PI) / 180
   return {
-    left: `calc(50% + ${Math.cos(rad) * radius}% - 60px)`,
-    top:  `calc(50% + ${Math.sin(rad) * radius}% - 20px)`,
+    left: `calc(50% + ${Math.cos(rad) * radius}% - 48px)`,
+    top:  `calc(50% + ${Math.sin(rad) * radius}% - 18px)`,
   }
 }
 
@@ -30,7 +30,7 @@ export default function DoctorSection() {
       />
 
       <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-6">
-        <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 sm:gap-16 lg:gap-24 items-center">
 
           {/* Left — Portrait */}
           <motion.div
@@ -38,31 +38,28 @@ export default function DoctorSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="relative flex items-center justify-center"
-            style={{ minHeight: 380 }}
+            className="relative flex items-center justify-center w-full max-w-[340px] sm:max-w-[380px] mx-auto min-h-[290px] sm:min-h-[360px] lg:min-h-[380px]"
           >
             {/* Radial glow */}
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-              <div className="w-72 h-72 rounded-full"
+              <div className="w-56 h-56 sm:w-72 sm:h-72 rounded-full"
                 style={{ background: 'radial-gradient(circle, rgba(251,102,3,0.12) 0%, transparent 70%)' }} />
             </div>
 
             {/* Portrait frame */}
-            <div className="relative"
+            <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full p-2"
               style={{
-                width: 320, height: 320,
-                borderRadius: '50%',
                 background: 'rgba(255,255,255,0.15)',
                 backdropFilter: 'blur(20px)',
                 WebkitBackdropFilter: 'blur(20px)',
                 border: '2px solid rgba(255,255,255,0.30)',
                 boxShadow: '0 32px 80px rgba(113,9,8,0.18), 0 8px 24px rgba(251,102,3,0.10)',
-                padding: 8,
               }}>
               <div className="w-full h-full rounded-full overflow-hidden bg-white/40">
                 <img
                   src="/images/dr_pavan_kumar_portrait.jpeg"
                   alt="Dr. Pavan Kumar — Consultant Nephrologist & Kidney Specialist"
+                  loading="lazy"
                   className="w-full h-full object-cover object-[center_12%]"
                 />
               </div>
@@ -72,22 +69,16 @@ export default function DoctorSection() {
             {badges.map(({ label, angle }) => (
               <motion.div
                 key={label}
-                animate={{ y: [-12, 0, -12] }}
+                animate={{ y: [-10, 0, -10] }}
                 transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut', delay: angle / 360 }}
-                className="absolute flex items-center justify-center"
+                className="absolute flex items-center justify-center px-3.5 sm:px-4.5 py-1.5 sm:py-2 text-[11px] sm:text-xs font-bold text-[#710908] whitespace-nowrap rounded-full"
                 style={{
                   ...badgePosition(angle),
-                  background: 'rgba(255,255,255,0.40)',
+                  background: 'rgba(255,255,255,0.60)',
                   backdropFilter: 'blur(40px)',
                   WebkitBackdropFilter: 'blur(40px)',
-                  border: '1px solid rgba(255,255,255,0.50)',
-                  borderRadius: 60,
-                  padding: '8px 18px',
-                  whiteSpace: 'nowrap',
+                  border: '1px solid rgba(255,255,255,0.65)',
                   boxShadow: '0 8px 24px rgba(113,9,8,0.12)',
-                  fontSize: 12,
-                  fontWeight: 700,
-                  color: '#710908',
                 }}
               >
                 {label}
@@ -105,16 +96,20 @@ export default function DoctorSection() {
             <p className="mb-3 font-bold" style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#FB6603' }}>
               Meet Your Doctor
             </p>
-            <h2 className="font-display font-bold leading-tight mb-2" style={{ fontSize: 48, color: '#710908' }}>
+            <h2 className="font-display font-bold leading-tight mb-2 text-3xl sm:text-4xl lg:text-5xl text-[#710908]">
               Dr. Pavan Kumar
             </h2>
-            <p className="mb-6 font-semibold" style={{ fontSize: 18, color: '#FB6603' }}>
-              MBBS, MD (General Medicine), DM (Nephrology) — Consultant Nephrologist &amp; Kidney Specialist
+            <p className="mb-1 font-semibold text-base sm:text-lg text-[#FB6603]">
+              MBBS, MD (General Medicine), DM (Nephrology)
             </p>
-            <p className="mb-4 leading-relaxed" style={{ fontSize: 18, color: '#A35E5D' }}>
+
+            <p className="mb-5 font-semibold text-base sm:text-lg text-[#FB6603]">
+              Consultant Nephrologist &amp; Kidney Transplant Physician
+            </p>
+            <p className="mb-4 leading-relaxed text-[15px] sm:text-base lg:text-lg text-[#A35E5D]">
               With 11 years of dedicated practice in nephrology, Dr. Pavan Kumar has developed a clear and methodical approach to kidney care. His clinical work spans the full spectrum of renal conditions — from early chronic kidney disease to dialysis and post-transplant follow-up.
             </p>
-            <p className="mb-10 leading-relaxed" style={{ fontSize: 18, color: '#A35E5D' }}>
+            <p className="mb-8 sm:mb-10 leading-relaxed text-[15px] sm:text-base lg:text-lg text-[#A35E5D]">
               Patients often remark on two qualities: the clarity with which he explains complex medical information, and the unhurried attention he gives during consultations. He believes that informed patients make better decisions, and that good medicine begins with listening. Having served patients from both urban and peripheral regions of Andhra Pradesh, Dr. Pavan remains committed to making specialised nephrology accessible beyond major metropolitan centres.
             </p>
 

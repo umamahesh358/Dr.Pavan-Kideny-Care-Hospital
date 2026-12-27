@@ -15,10 +15,11 @@
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
 
   body {
     font-family: 'League Spartan', sans-serif;
+    font-size: 15px;
     background-color: var(--cream);
     color: #1a0a0a;
     overflow-x: hidden;
@@ -109,13 +110,15 @@
 .btn-primary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 14px 28px;
+  min-height: 44px;
+  padding: 12px 24px;
   border-radius: 100px;
   background: linear-gradient(135deg, #710908 0%, #a33b0a 50%, #FB6603 100%);
   color: white;
   font-weight: 600;
-  font-size: 14px;
+  font-size: 15px;
   letter-spacing: 0.01em;
   box-shadow: 0 4px 20px rgba(113,9,8,0.35), 0 1px 0 rgba(255,255,255,0.15) inset;
   transition: all 0.25s ease;
@@ -141,15 +144,17 @@
 .btn-ghost {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 13px 28px;
+  min-height: 44px;
+  padding: 11px 24px;
   border-radius: 100px;
   background: rgba(255,255,255,0.6);
   backdrop-filter: blur(20px);
   border: 1.5px solid rgba(113,9,8,0.15);
   color: #710908;
   font-weight: 600;
-  font-size: 14px;
+  font-size: 15px;
   transition: all 0.25s ease;
   cursor: pointer;
 }
@@ -184,7 +189,7 @@
   border: 1.5px solid rgba(255,255,255,0.8);
   border-radius: 14px;
   padding: 13px 16px;
-  font-size: 14px;
+  font-size: 15px;
   color: #1a0a0a;
   transition: all 0.2s ease;
   outline: none;
@@ -211,3 +216,8 @@
 }
 
 .animate-float-slow { animation: float-slow 6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-float-slow { animation: none; }
+}
