@@ -5,7 +5,7 @@ const origin = typeof window !== 'undefined' ? window.location.origin : ''
 
 export const clinicAddress = {
   '@type': 'PostalAddress',
-  streetAddress: 'Door no: 13-204, beside Sono Vision, T V R Colony, Poranki',
+  streetAddress: 'Door no: 13-204, Beside Sono Vision, Poranki, Krishna District',
   addressLocality: 'Vijayawada',
   addressRegion: 'Andhra Pradesh',
   postalCode: '521137',
@@ -29,8 +29,8 @@ export const physicianSchema = {
   honorificSuffix: 'MBBS, MD, DM (Nephrology)',
   description:
     "Dr. Pavan Kumar is a super-speciality trained nephrologist and one of the best kidney specialists in Vijayawada and Poranki, Andhra Pradesh, with 15+ years of experience treating 5,000+ patients across CKD, dialysis, kidney transplant and hypertension care.",
-  telephone: '+91-98765-43210',
-  email: 'info@drpavankidneycare.com',
+  telephone: '+91-7842-907-155',
+  email: 'customercare@drpavankidneycare.in',
   address: clinicAddress,
   worksFor: { '@type': 'MedicalClinic', name: "Dr. Pavan Kidney Care" },
   memberOf: [
@@ -53,8 +53,8 @@ export const clinicSchema = {
   url: origin,
   image: `${origin}/logos/logo.png`,
   logo: `${origin}/logos/logo.png`,
-  telephone: '+91-98765-43210',
-  email: 'info@drpavankidneycare.com',
+  telephone: '+91-7842-907-155',
+  email: 'customercare@drpavankidneycare.in',
   priceRange: '₹₹',
   address: clinicAddress,
   geo: clinicGeo,
@@ -75,6 +75,6 @@ export const clinicSchema = {
   ],
   founder: { '@type': 'Person', name: 'Dr. Pavan Kumar' },
   employee: physicianSchema,
-  hasMap: 'https://maps.google.com/?q=Door+no+13-204+beside+Sono+Vision+T+V+R+Colony+Poranki+Vijayawada+Andhra+Pradesh+521137',
+  hasMap: 'https://maps.google.com/?q=Door+no+13-204+Beside+Sono+Vision+Poranki+Krishna+District+Andhra+Pradesh+521137',
   sameAs: [],
 }

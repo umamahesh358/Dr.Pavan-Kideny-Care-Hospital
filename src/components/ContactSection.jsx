@@ -11,14 +11,14 @@ const contactCards = [
   {
     icon: Mail,
     title: 'Email Us',
-    lines: ['customercare@drpavankidneycare.com'],
-    href: 'mailto:customercare@drpavankidneycare.com',
+    lines: ['customercare@drpavankidneycare.in'],
+    href: 'mailto:customercare@drpavankidneycare.in',
   },
   {
     icon: MapPin,
     title: 'Visit Us',
-    lines: ['Door no: 13-204, Beside Sono Vision', 'Poranki', 'Vijayawada, Andhra Pradesh 521137'],
-    href: 'https://maps.google.com/?q=Door+no+13-204+beside+Sono+Vision+T+V+R+Colony+Poranki+Vijayawada+Andhra+Pradesh+521137',
+    lines: ['Door no: 13-204, Beside Sono Vision', 'Poranki, Krishna District', 'Andhra Pradesh 521137'],
+    href: 'https://maps.google.com/?q=Door+no+13-204+Beside+Sono+Vision+Poranki+Krishna+District+Andhra+Pradesh+521137',
   },
   {
     icon: Clock,
@@ -99,7 +99,7 @@ export default function ContactSection() {
           style={{ borderRadius: 28, border: '1px solid rgba(219,171,157,0.30)', boxShadow: '0 24px 80px rgba(113,9,8,0.08)' }}>
           <iframe
             title="Centre location"
-            src="https://maps.google.com/maps?q=T+V+R+Colony%2C+Poranki%2C+Vijayawada%2C+Andhra+Pradesh+521137&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            src="https://maps.google.com/maps?q=Door+no+13-204%2C+Beside+Sono+Vision%2C+Poranki%2C+Krishna+District%2C+Andhra+Pradesh+521137&t=&z=15&ie=UTF8&iwloc=&output=embed"
             className="w-full h-[260px] sm:h-[340px] lg:h-[380px] border-0 block"
             allowFullScreen=""
             loading="lazy"

@@ -116,7 +116,7 @@ export default function Navbar() {
 
           {/* Call Now + Hamburger */}
           <div className="flex items-center gap-2 shrink-0">
-            <a href="tel:+919876543210" className="hidden sm:inline-flex btn-primary text-xs px-4 lg:px-5 py-2.5 shrink-0">
+            <a href="tel:+917842907155" className="hidden sm:inline-flex btn-primary text-xs px-4 lg:px-5 py-2.5 shrink-0">
               <Phone size={13} /> Call Now
             </a>
 
@@ -202,7 +202,7 @@ export default function Navbar() {
               </nav>
 
               <div className="px-4 pb-8 pt-4" style={{ borderTop: '1px solid rgba(255,255,255,0.28)' }}>
-                <a href="tel:+919876543210" className="btn-primary w-full justify-center" onClick={() => setOpen(false)}>
+                <a href="tel:+917842907155" className="btn-primary w-full justify-center" onClick={() => setOpen(false)}>
                   <Phone size={15} /> Call Now
                 </a>
                 <p className="text-center text-xs text-[#4a0605]/40 mt-3">Mon–Sat · 9AM – 7PM</p>

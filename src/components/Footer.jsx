@@ -27,7 +27,7 @@ const services = [
 ]
 
 const linkHoverStyle = { color: '#FB6603' }
-const linkBaseStyle = { color: 'rgba(219,171,157,0.82)', fontSize: 15, textDecoration: 'none', transition: 'color 0.2s' }
+const linkBaseStyle = { color: 'rgba(255, 248, 244, 0.94)', fontSize: 15, textDecoration: 'none', transition: 'color 0.2s' }
 
 function FooterLink({ href, children }) {
   const [hovered, setHovered] = useState(false)
@@ -117,7 +117,7 @@ export default function Footer() {
                   />
                 </div>
 
-                <p style={{ fontSize: 15, color: 'rgba(219,171,157,0.85)', lineHeight: 1.75, maxWidth: 360 }}>
+                <p style={{ fontSize: 15, color: 'rgba(255, 248, 244, 0.92)', lineHeight: 1.75, maxWidth: 360 }}>
                   Specialised nephrology and kidney care delivered with clinical precision, advanced technology, and compassionate listening for patients across Andhra Pradesh.
                 </p>
 
@@ -125,20 +125,20 @@ export default function Footer() {
                 <div
                   className="mt-6 p-3.5 rounded-xl flex items-center gap-3"
                   style={{
-                    background: 'rgba(255,255,255,0.035)',
-                    border: '1px solid rgba(255,255,255,0.08)',
+                    background: 'rgba(255,255,255,0.06)',
+                    border: '1px solid rgba(255,255,255,0.12)',
                     backdropFilter: 'blur(10px)',
                   }}
                 >
                   <div
                     className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0"
-                    style={{ background: 'rgba(251,102,3,0.15)', color: '#FB6603' }}
+                    style={{ background: 'rgba(251,102,3,0.18)', color: '#FB6603' }}
                   >
                     <Activity size={16} />
                   </div>
                   <div>
                     <p className="text-white text-xs font-semibold">Comprehensive Diagnostic Wing</p>
-                    <p style={{ fontSize: 11.5, color: 'rgba(219,171,157,0.70)' }}>
+                    <p style={{ fontSize: 11.5, color: 'rgba(255, 248, 244, 0.84)' }}>
                       In-house CT, Ultrasound, Digital X-ray &amp; Hormone Labs
                     </p>
                   </div>
@@ -146,14 +146,14 @@ export default function Footer() {
               </div>
 
               {/* General timings and email */}
-              <div className="mt-6 pt-5 border-t border-white/5 space-y-2">
+              <div className="mt-6 pt-5 border-t border-white/10 space-y-2">
                 <div className="flex items-center gap-2.5">
                   <Mail size={13} style={{ color: '#FB6603' }} className="shrink-0" />
-                  <FooterLink href="mailto:info@drpavankidneycare.com">customercare@drpavankidneycare.com</FooterLink>
+                  <FooterLink href="mailto:customercare@drpavankidneycare.in">customercare@drpavankidneycare.in</FooterLink>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Clock size={13} style={{ color: '#FB6603' }} className="shrink-0" />
-                  <span style={{ fontSize: 13, color: 'rgba(219,171,157,0.80)' }}>Mon–Sun : 24/7</span>
+                  <span style={{ fontSize: 13.5, color: 'rgba(255, 248, 244, 0.92)' }}>Mon–Sun : 24/7</span>
                 </div>
               </div>
             </div>
@@ -205,12 +205,12 @@ export default function Footer() {
                   <p className="font-semibold text-xs tracking-wider uppercase flex items-center gap-1.5 mb-1.5" style={{ color: '#FB6603' }}>
                     <MapPin size={13} className="shrink-0" /> Poranki Centre (Vijayawada)
                   </p>
-                  <p style={{ fontSize: 12.5, color: 'rgba(219,171,157,0.85)', lineHeight: 1.5 }}>
-                    Door no: 13-204, Beside Sono Vision, Poranki, Vijayawada, AP 521137
+                  <p style={{ fontSize: 13, color: 'rgba(255, 248, 244, 0.92)', lineHeight: 1.55 }}>
+                    Door no: 13-204, Beside Sono Vision, Poranki, Krishna District, Andhra Pradesh 521137
                   </p>
                   <div className="mt-2 flex items-center gap-2">
                     <Phone size={12} style={{ color: '#FB6603' }} className="shrink-0" />
-                    <FooterLink href="tel:+919876543210">+91 7842 907 155</FooterLink>
+                    <FooterLink href="tel:+917842907155">+91 7842 907 155</FooterLink>
                   </div>
                 </div>
 
@@ -218,23 +218,23 @@ export default function Footer() {
                 <div
                   className="p-3.5 rounded-xl transition-all duration-300 hover:border-orange-500/40"
                   style={{
-                    background: 'rgba(255,255,255,0.04)',
-                    border: '1px solid rgba(255,255,255,0.08)',
+                    background: 'rgba(255,255,255,0.06)',
+                    border: '1px solid rgba(255,255,255,0.12)',
                     backdropFilter: 'blur(10px)',
                   }}
                 >
                   <p className="font-semibold text-xs tracking-wider uppercase flex items-center gap-1.5 mb-1.5" style={{ color: '#FB6603' }}>
-                    <MapPin size={13} className="shrink-0" /> Machilipatnam 
+                    <MapPin size={13} className="shrink-0" /> Machilipatnam
                   </p>
-                  <p style={{ fontSize: 12.5, color: 'rgba(219,171,157,0.85)', lineHeight: 1.5 }}>
-                    Beside Anjaneya Swamy Temple, Police Quarters, Machilipatnam - 521001
+                  <p style={{ fontSize: 13, color: 'rgba(255, 248, 244, 0.92)', lineHeight: 1.55 }}>
+                    Beside Anjaneya Swamy Temple, Police Quarters, Machilipatnam, Andhra Pradesh 521001
                   </p>
                   <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
                     <div className="flex items-center gap-1.5">
                       <Phone size={12} style={{ color: '#FB6603' }} className="shrink-0" />
                       <FooterLink href="tel:+917207099144">+91 72070 99144</FooterLink>
                     </div>
-                    <span style={{ color: 'rgba(219,171,157,0.40)' }}>·</span>
+                    <span style={{ color: 'rgba(255, 248, 244, 0.55)' }}>·</span>
                     <div className="flex items-center gap-1.5">
                       <Phone size={12} style={{ color: '#FB6603' }} className="shrink-0" />
                       <FooterLink href="tel:+917207099166">+91 72070 99166</FooterLink>
@@ -246,29 +246,31 @@ export default function Footer() {
                 <div
                   className="p-3.5 sm:p-4 rounded-xl transition-all duration-300 hover:border-orange-500/40"
                   style={{
-                    background: 'rgba(255,255,255,0.04)',
-                    border: '1px solid rgba(255,255,255,0.08)',
+                    background: 'rgba(255,255,255,0.06)',
+                    border: '1px solid rgba(255,255,255,0.12)',
                     backdropFilter: 'blur(10px)',
                   }}
                 >
-                  {/* Seamlessly blended iRIS Logo */}
-                  <div className="flex items-center justify-between gap-3 mb-2.5">
-                    <img
-                      src="/images/iris_diagnostics_dark_footer.png"
-                      alt="iRIS IMAGING & DIAGNOSTICS — Compassion · Innovation · Trust"
-                      loading="lazy"
-                      className="h-9 sm:h-10 w-auto object-contain"
-                    />
+                  {/* Crisp white badge behind iRIS Logo so name & tagline stand out cleanly */}
+                  <div className="flex items-center justify-between gap-3 mb-3">
+                    <div className="bg-white rounded-xl px-3 py-1.5 shadow-sm inline-flex items-center">
+                      <img
+                        src="/images/iris_diagnostics_transparent.png"
+                        alt="iRIS IMAGING & DIAGNOSTICS — Compassion · Innovation · Trust"
+                        loading="lazy"
+                        className="h-9 sm:h-10 w-auto object-contain"
+                      />
+                    </div>
                     <span
-                      className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full"
-                      style={{ background: 'rgba(251,102,3,0.15)', color: '#FB6603' }}
+                      className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-full shrink-0"
+                      style={{ background: 'rgba(251,102,3,0.18)', color: '#FC9F5E' }}
                     >
                       Diagnostics
                     </span>
                   </div>
 
-                  <p style={{ fontSize: 12.5, color: 'rgba(219,171,157,0.85)', lineHeight: 1.5 }}>
-                    D.No: 13-204, Beside SonoVision, Poranki, Krishna - 521137
+                  <p style={{ fontSize: 13, color: 'rgba(255, 248, 244, 0.92)', lineHeight: 1.55 }}>
+                    Door no: 13-204, Beside Sono Vision, Poranki, Krishna District, Andhra Pradesh 521137
                   </p>
 
                   <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -276,7 +278,7 @@ export default function Footer() {
                       <Phone size={12} style={{ color: '#FB6603' }} className="shrink-0" />
                       <FooterLink href="tel:08662585888">0866 258 5888</FooterLink>
                     </div>
-                    <span style={{ color: 'rgba(219,171,157,0.40)' }}>·</span>
+                    <span style={{ color: 'rgba(255, 248, 244, 0.55)' }}>·</span>
                     <div className="flex items-center gap-1.5">
                       <Phone size={12} style={{ color: '#FB6603' }} className="shrink-0" />
                       <FooterLink href="tel:+919675219999">+91 967 521 9999</FooterLink>
@@ -292,9 +294,9 @@ export default function Footer() {
           {/* Bottom copyright bar */}
           <div
             className="flex flex-col sm:flex-row items-center justify-between gap-3"
-            style={{ borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: 24 }}
+            style={{ borderTop: '1px solid rgba(255,255,255,0.12)', paddingTop: 24 }}
           >
-            <p style={{ fontSize: 12, color: 'rgba(219,171,157,0.55)' }}>
+            <p style={{ fontSize: 13, color: 'rgba(255, 248, 244, 0.78)' }}>
               © {new Date().getFullYear()} Dr. PAVAN KIDNEY CARE all rights reserved.
             </p>
             <div className="flex items-center gap-5">
@@ -311,7 +313,7 @@ export default function Footer() {
       {/* Floating CTA — WhatsApp & Call */}
       <div className="fixed bottom-5 right-4 sm:bottom-8 sm:right-6 z-40 flex flex-col gap-2.5 sm:gap-3">
         <motion.a
-          href="https://wa.me/919876543210"
+          href="https://wa.me/917842907155"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"
@@ -329,7 +331,7 @@ export default function Footer() {
         </motion.a>
 
         <motion.a
-          href="tel:+91 7842 907 155"
+          href="tel:+917842907155"
           aria-label="Call us"
           initial={{ opacity: 0, x: 40 }}
           animate={{ opacity: 1, x: 0 }}

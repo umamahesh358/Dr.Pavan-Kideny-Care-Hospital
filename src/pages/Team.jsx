@@ -144,7 +144,7 @@ export default function Team() {
               </p>
 
               <div className="flex flex-wrap gap-3">
-                <a href="tel:+919876543210" className="btn-primary">
+                <a href="tel:+917842907155" className="btn-primary">
                   <Phone size={15} /> Book an Appointment
                 </a>
                 <a href="/#contact" className="btn-ghost">Visit Our Centre</a>

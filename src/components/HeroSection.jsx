@@ -54,7 +54,7 @@ export default function HeroSection() {
 
               <motion.div {...fadeUp(0.4)} className="flex flex-wrap gap-3 mb-8 sm:mb-10">
                 <a href="#contact" className="btn-primary">Book Your Consultation</a>
-                <a href="tel:+919876543210" className="btn-ghost">24/7 Emergency Support</a>
+                <a href="tel:+917842907155" className="btn-ghost">24/7 Emergency Support</a>
               </motion.div>
 
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55, duration: 0.6 }}
