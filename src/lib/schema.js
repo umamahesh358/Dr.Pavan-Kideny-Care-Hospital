@@ -76,5 +76,8 @@ export const clinicSchema = {
   founder: { '@type': 'Person', name: 'Dr. Pavan Kumar' },
   employee: physicianSchema,
   hasMap: 'https://maps.google.com/?q=Door+no+13-204+Beside+Sono+Vision+Poranki+Krishna+District+Andhra+Pradesh+521137',
-  sameAs: [],
+  sameAs: [
+    'https://youtube.com/@dr.pavankidneycare?si=nK9w4EJmwkobcG8d',
+    'https://www.instagram.com/dr.pavankidney/',
+  ],
 }
