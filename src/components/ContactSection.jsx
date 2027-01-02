@@ -68,14 +68,13 @@ export default function ContactSection() {
                 viewport={{ once: true }} transition={{ duration: 0.6, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}>
                 <Wrapper
                   {...(href ? { href, target: href.startsWith('http') ? '_blank' : undefined, rel: href.startsWith('http') ? 'noopener noreferrer' : undefined } : {})}
-                  className="block h-full text-center transition-transform hover:-translate-y-1"
+                  className="block h-full text-center transition-transform hover:-translate-y-1 p-6 sm:p-7 lg:p-8"
                   style={{
                     background: 'rgba(255,255,255,0.55)',
                     backdropFilter: 'blur(20px)',
                     WebkitBackdropFilter: 'blur(20px)',
                     border: '1px solid rgba(219,171,157,0.30)',
                     borderRadius: 24,
-                    padding: '32px 24px',
                     boxShadow: '0 16px 50px rgba(113,9,8,0.06)',
                   }}>
                   <div className="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-5"

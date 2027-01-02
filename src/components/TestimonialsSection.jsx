@@ -133,21 +133,21 @@ export default function TestimonialsSection() {
           </div>
 
           {/* Navigation */}
-          <div className="flex items-center justify-center gap-5 mt-8">
+          <div className="flex items-center justify-center gap-3 sm:gap-5 mt-8">
             {/* Prev */}
             <button onClick={prev} aria-label="Previous"
-              className="w-11 h-11 rounded-full flex items-center justify-center transition-all hover:scale-105"
+              className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 transition-all hover:scale-105 cursor-pointer"
               style={{ background: 'rgba(255,255,255,0.60)', backdropFilter: 'blur(20px)', border: '1px solid rgba(255,255,255,0.75)', color: '#710908', boxShadow: '0 4px 16px rgba(113,9,8,0.08)' }}>
               <ChevronLeft size={18} />
             </button>
 
             {/* Dots */}
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
               {testimonials.map((_, i) => (
                 <button key={i} onClick={() => setIndex(i)} aria-label={`Go to ${i + 1}`}
                   style={{
                     height: 8,
-                    width: i === index ? 32 : 8,
+                    width: i === index ? 28 : 8,
                     borderRadius: 8,
                     background: i === index ? '#FB6603' : '#DBAB9D',
                     border: 'none',
@@ -160,7 +160,7 @@ export default function TestimonialsSection() {
 
             {/* Next */}
             <button onClick={next} aria-label="Next"
-              className="w-11 h-11 rounded-full flex items-center justify-center transition-all hover:scale-105"
+              className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 transition-all hover:scale-105 cursor-pointer"
               style={{ background: 'rgba(255,255,255,0.60)', backdropFilter: 'blur(20px)', border: '1px solid rgba(255,255,255,0.75)', color: '#710908', boxShadow: '0 4px 16px rgba(113,9,8,0.08)' }}>
               <ChevronRight size={18} />
             </button>

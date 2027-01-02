@@ -22,8 +22,9 @@ const services = [
   { label: 'Kidney Infections',        link: '/services/kidney-infections' },
   { label: 'Kidney Stones',            link: '/services/kidney-stones' },
   { label: 'Pediatric Kidney Care',    link: '/services/pediatric-kidney-diseases' },
-  { label: 'Dialysis Care',            link: '/services/dialysis' },
-  { label: 'Kidney Transplantation',   link: '/services/transplant' },
+  { label: 'Dialysis Care',             link: '/services/dialysis' },
+  { label: 'Kidney Transplantation',    link: '/services/transplant' },
+  { label: 'Interventional Nephrology', link: '/services/interventional-nephrology' },
 ]
 
 const linkHoverStyle = { color: '#FB6603' }
@@ -94,7 +95,7 @@ export default function Footer() {
           }}
         />
 
-        <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-6" style={{ paddingTop: 80, paddingBottom: 48 }}>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-6 pt-16 sm:pt-20 pb-20 sm:pb-12">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 mb-14">
 
             {/* Col 1 — Brand & Care Mission */}
@@ -409,7 +410,7 @@ export default function Footer() {
             transition={{ duration: 0.25 }}
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             aria-label="Scroll to top"
-            className="fixed bottom-5 left-4 sm:bottom-8 sm:left-6 z-40 w-11 h-11 sm:w-12 sm:h-12 rounded-full flex items-center justify-center text-white"
+            className="hidden sm:flex fixed bottom-8 left-6 z-40 w-12 h-12 rounded-full items-center justify-center text-white"
             style={{
               background: 'linear-gradient(135deg, #FB6603, #FC9F5E)',
               boxShadow: '0 6px 24px rgba(251,102,3,0.45)',

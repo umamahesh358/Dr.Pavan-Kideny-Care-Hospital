@@ -28,7 +28,7 @@ export const physicianSchema = {
   medicalSpecialty: 'Nephrology',
   honorificSuffix: 'MBBS, MD, DM (Nephrology)',
   description:
-    "Dr. Pavan Kumar is a super-speciality trained nephrologist and one of the best kidney specialists in Vijayawada and Poranki, Andhra Pradesh, with 15+ years of experience treating 5,000+ patients across CKD, dialysis, kidney transplant and hypertension care.",
+    "Dr. Pavan Kumar is a super-speciality trained nephrologist and one of the best kidney specialists in Vijayawada and Poranki, Andhra Pradesh, with 11+ years of experience treating 5,000+ patients across CKD, dialysis, kidney transplant and hypertension care.",
   telephone: '+91-7842-907-155',
   email: 'customercare@drpavankidneycare.in',
   address: clinicAddress,
@@ -68,9 +68,9 @@ export const clinicSchema = {
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-      opens: '09:00',
-      closes: '19:00',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '00:00',
+      closes: '23:59',
     },
   ],
   founder: { '@type': 'Person', name: 'Dr. Pavan Kumar' },

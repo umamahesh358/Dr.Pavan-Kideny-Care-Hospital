@@ -83,7 +83,7 @@ export default function ServiceCards() {
                   >
                     {cardTitle}
                   </h3>
-                  <p className="text-[15px] sm:text-base leading-relaxed line-clamp-2" style={{ color: '#A35E5D' }}>
+                  <p className="text-[15px] sm:text-base leading-relaxed sm:line-clamp-3 lg:line-clamp-2" style={{ color: '#A35E5D' }}>
                     {cardDesc}
                   </p>
                 </div>

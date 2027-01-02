@@ -16,6 +16,7 @@ export const HOME_HIGHLIGHT_SLUGS = [
   'pediatric-kidney-diseases',
   'dialysis',
   'transplant',
+  'interventional-nephrology',
 ]
 
 export const CLINICAL_SLUGS = [
@@ -29,6 +30,7 @@ export const CLINICAL_SLUGS = [
   'pediatric-kidney-diseases',
   'dialysis',
   'transplant',
+  'interventional-nephrology',
 ]
 
 export const DIAGNOSTIC_SLUGS = [
@@ -60,7 +62,7 @@ export const SERVICES = {
     title: 'Chronic Kidney Disease Care',
     subtitle: 'Careful, systematic management to detect kidney decline early, slow progression, and protect your quality of life.',
     seoTitle: 'Chronic Kidney Disease (CKD) Treatment in Vijayawada & Poranki',
-    metaDescription: 'Comprehensive Chronic Kidney Disease (CKD) staging, medication management, dietary planning, and long-term nephrology care at Dr. Pavan Kidney Care Centre, Vijayawada.',
+    metaDescription: 'Comprehensive Chronic Kidney Disease (CKD) staging, medication management, dietary planning, and long-term nephrology care at Dr. Pavan Kidney Care, Vijayawada.',
     intro: `Chronic Kidney Disease (CKD) is a gradual, long-term decline in the kidneys' ability to filter waste products and excess fluid from the blood. Because the kidneys can compensate for early loss of function, CKD often develops silently without noticeable symptoms in its initial stages. By the time fatigue, ankle swelling, changes in urination, or appetite loss appear, kidney function may already have reduced significantly — which is why proactive screening and early specialist care make a decisive difference.
 
 At Dr. Pavan Kidney Care, we focus on early detection, accurate staging (Stages 1 to 5 using eGFR and urine albumin-to-creatinine ratio), and identifying underlying drivers such as diabetes, hypertension, or glomerular inflammation. Patients travelling from Poranki, Vijayawada, Machilipatnam, and surrounding districts across Andhra Pradesh receive clear, unhurried explanations of their reports and stage of kidney health.
@@ -97,7 +99,7 @@ Through targeted blood pressure control, kidney-protective medications, avoidanc
     title: 'Acute Kidney Injury Management',
     subtitle: 'Rapid identification, cause-directed treatment, and careful recovery support during sudden kidney decline.',
     seoTitle: 'Acute Kidney Injury (AKI) Treatment in Vijayawada & Poranki',
-    metaDescription: 'Prompt diagnosis and critical care management for Acute Kidney Injury (AKI) at Dr. Pavan Kidney Care Centre, Poranki, Vijayawada.',
+    metaDescription: 'Prompt diagnosis and critical care management for Acute Kidney Injury (AKI) at Dr. Pavan Kidney Care, Poranki, Vijayawada.',
     intro: `Acute Kidney Injury (AKI) is a sudden decline in kidney function that develops over hours or days, causing waste products to build up in the blood and disrupting fluid, electrolyte, and acid-base balance. Unlike chronic kidney disease, AKI occurs abruptly — often triggered by severe dehydration, serious infections, sepsis, blood pressure drops, urinary blockages, or exposure to kidney-toxic medications such as frequent NSAID painkillers or certain antibiotics.
 
 Prompt medical attention is essential because early intervention can often reverse AKI and restore normal or near-normal kidney function. Warning signs can include a sudden drop in urine output, swelling in the legs or face, shortness of breath, confusion, nausea, or severe weakness — though in hospitalised patients, AKI may first be detected through rising serum creatinine on blood tests.
@@ -134,7 +136,7 @@ Careful correction of fluid status, dangerous electrolyte imbalances such as hig
     title: 'Nephrotic Syndrome Care',
     subtitle: 'Precise diagnosis and targeted therapy to stop excessive protein loss, relieve swelling, and protect glomerular health.',
     seoTitle: 'Nephrotic Syndrome Treatment in Vijayawada & Poranki',
-    metaDescription: 'Expert diagnosis and management of Nephrotic Syndrome in adults and children — proteinuria control, oedema relief, and biopsy-guided therapy at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Expert diagnosis and management of Nephrotic Syndrome in adults and children — proteinuria control, oedema relief, and biopsy-guided therapy at Dr. Pavan Kidney Care.',
     intro: `Nephrotic syndrome is a collection of clinical signs that occur when the kidneys' tiny filtering units — the glomeruli — become damaged and allow excessive amounts of protein (especially albumin) to leak from the blood into the urine. Instead of staying in the bloodstream to maintain fluid balance, vital protein is lost, leading to a cascade of symptoms including noticeable swelling (oedema), low blood albumin, and elevated cholesterol and triglycerides.
 
 Patients with nephrotic syndrome often notice puffiness around the eyes in the morning, swelling in the feet, ankles, legs, or abdomen, unexplained weight gain from fluid retention, fatigue, and noticeably foamy or bubbly urine. Nephrotic syndrome can affect both children and adults, and its underlying causes range from primary glomerular conditions (such as minimal change disease, focal segmental glomerulosclerosis, or membranous nephropathy) to secondary causes like diabetes or autoimmune conditions.
@@ -171,7 +173,7 @@ Treatment focuses both on relieving uncomfortable swelling with diuretics and sa
     title: 'Diabetic Kidney Disease Care',
     subtitle: 'Proactive screening and modern, evidence-based therapies to protect kidneys affected by diabetes.',
     seoTitle: 'Diabetic Kidney Disease (Diabetic Nephropathy) Care in Vijayawada',
-    metaDescription: 'Specialized Diabetic Kidney Disease (DKD) screening, uACR & eGFR monitoring, SGLT2/renoprotective therapy, and diet plans at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Specialized Diabetic Kidney Disease (DKD) screening, uACR & eGFR monitoring, SGLT2/renoprotective therapy, and diet plans at Dr. Pavan Kidney Care.',
     intro: `Diabetic Kidney Disease (DKD), also known as diabetic nephropathy, is one of the most common long-term complications of both Type 1 and Type 2 diabetes. Over time, persistently elevated blood glucose and high blood pressure strain and damage the delicate blood vessels and filtering units inside the kidneys. Because early diabetic kidney changes develop silently without pain or obvious symptoms, routine annual screening is the most effective way to protect your kidneys.
 
 In its earliest stage, DKD shows up only as small amounts of albumin protein leaking into the urine (microalbuminuria) or subtle changes in filtration rate (eGFR). As the condition advances without treatment, patients may notice persistent ankle or facial swelling, foamy urine, worsening blood pressure control, fatigue, or changing insulin and tablet requirements.
@@ -208,7 +210,7 @@ Every patient receives coordinated blood-sugar, blood-pressure, and dietary coun
     title: 'Hypertension & Renal Blood Pressure Control',
     subtitle: 'Precise blood pressure diagnosis and kidney-safe treatment to break the cycle between hypertension and kidney injury.',
     seoTitle: 'Renal Hypertension & Blood Pressure Care in Vijayawada & Poranki',
-    metaDescription: 'Expert evaluation of high blood pressure and renal hypertension, secondary cause work-up, and kidney-safe antihypertensive care at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Expert evaluation of high blood pressure and renal hypertension, secondary cause work-up, and kidney-safe antihypertensive care at Dr. Pavan Kidney Care.',
     intro: `Hypertension (high blood pressure) and kidney disease are closely intertwined: persistent high blood pressure damages the tiny filtering blood vessels inside the kidneys, while weakened kidneys lose their ability to regulate fluid and salt, driving blood pressure even higher. Treating blood pressure as an integral part of kidney care is essential for protecting both renal function and long-term heart health.
 
 High blood pressure rarely causes obvious symptoms on its own, yet uncontrolled readings silently accelerate kidney scarring. In some patients — particularly younger adults, those with sudden severe hypertension, or individuals whose blood pressure remains high despite taking three or more medications (resistant hypertension) — an underlying kidney or hormonal cause may be responsible.
@@ -245,7 +247,7 @@ Patients also receive clear instructions on accurate home blood pressure trackin
     title: 'Kidney Infections (Pyelonephritis) Care',
     subtitle: 'Rapid diagnosis, culture-targeted treatment, and evaluation of underlying causes to prevent recurrence and kidney scarring.',
     seoTitle: 'Kidney Infection (Pyelonephritis) Treatment in Vijayawada & Poranki',
-    metaDescription: 'Prompt evaluation and targeted antibiotic management for kidney infections (pyelonephritis) and recurrent urinary tract infections at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Prompt evaluation and targeted antibiotic management for kidney infections (pyelonephritis) and recurrent urinary tract infections at Dr. Pavan Kidney Care.',
     intro: `A kidney infection, medically known as pyelonephritis, is a serious type of urinary tract infection (UTI) that usually begins in the bladder and travels upward into one or both kidneys. Unlike a simple lower bladder infection, a kidney infection requires prompt medical evaluation and complete antibiotic treatment to prevent severe illness, bloodstream infection (sepsis), or lasting kidney scarring.
 
 Symptoms often develop quickly over hours or a couple of days and commonly include fever and chills, pain in the back, side (flank), or groin, painful or burning urination, frequent or urgent need to pass urine, cloudy or blood-tinged urine, and nausea or vomiting. In infants, elderly individuals, or people with diabetes, warning signs may be subtler — such as unexplained high fever, sudden weakness, or confusion.
@@ -282,7 +284,7 @@ Beyond resolving the active infection — whether via targeted oral antibiotics 
     title: 'Kidney Stone Treatment',
     subtitle: 'Accurate diagnosis, targeted stone management, and metabolic prevention tailored to stop painful recurrences.',
     seoTitle: 'Kidney Stone Diagnosis & Prevention in Vijayawada & Poranki',
-    metaDescription: 'Comprehensive kidney stone evaluation, ultrasound & CT diagnosis, medical therapy, urology coordination, and recurrence prevention at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Comprehensive kidney stone evaluation, ultrasound & CT diagnosis, medical therapy, urology coordination, and recurrence prevention at Dr. Pavan Kidney Care.',
     intro: `Kidney stones are hard mineral and salt deposits that form inside the kidneys when urine becomes overly concentrated. While small stones may pass quietly, stones that move into the ureter can cause sudden, intense pain in the back, side, or lower abdomen, often accompanied by nausea, vomiting, burning urination, or blood in the urine.
 
 Without finding out why a stone formed, kidney stones frequently return. At Dr. Pavan Kidney Care, we look beyond immediate pain relief to identify the underlying metabolic, dietary, and structural factors driving stone formation — whether calcium oxalate, uric acid, struvite, or cystine stones.
@@ -319,7 +321,7 @@ Once the acute episode is resolved, we perform a metabolic stone work-up and pro
     title: 'Pediatric Kidney Diseases Care',
     subtitle: 'Compassionate, child-friendly kidney evaluation and long-term support to protect childhood growth and lifelong renal health.',
     seoTitle: 'Pediatric Kidney Disease Care in Vijayawada & Poranki',
-    metaDescription: 'Child-friendly evaluation and management for pediatric nephrotic syndrome, urinary tract infections, congenital kidney anomalies, and childhood hypertension at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Child-friendly evaluation and management for pediatric nephrotic syndrome, urinary tract infections, congenital kidney anomalies, and childhood hypertension at Dr. Pavan Kidney Care.',
     intro: `Kidney conditions in infants, children, and adolescents differ significantly from adult kidney disease. While adult kidney problems are often linked to diabetes or long-standing hypertension, pediatric kidney diseases frequently stem from congenital differences present at birth, inherited conditions, childhood nephrotic syndrome, recurrent urinary tract infections, or post-infectious kidney inflammation.
 
 Early symptoms in children can be subtle and easily mistaken for routine childhood illnesses. Parents should watch for morning puffiness around the eyes, swelling in the legs or tummy, pink, brown, or foamy urine, painful urination, sudden new bedwetting in an already toilet-trained child, unexplained fevers, poor appetite, persistent tiredness, or slower-than-expected height and weight growth.
@@ -393,7 +395,7 @@ Beyond the dialysis chair, Dr. Pavan Kumar oversees timely vascular access plann
     title: 'Kidney Transplantation & Follow-Up Care',
     subtitle: 'Comprehensive pre-transplant evaluation and vigilant lifelong post-transplant care to protect your new kidney.',
     seoTitle: 'Kidney Transplant Evaluation & Follow-Up Care in Vijayawada & Poranki',
-    metaDescription: 'Pre-transplant readiness, living & deceased donor guidance, immunosuppression level monitoring, and post-transplant nephrology care at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Pre-transplant readiness, living & deceased donor guidance, immunosuppression level monitoring, and post-transplant nephrology care at Dr. Pavan Kidney Care.',
     intro: `For eligible patients with advanced chronic kidney disease or kidney failure, a kidney transplant often offers the best long-term outlook for energy, freedom from routine dialysis, and overall quality of life. Successful transplantation is a long-term partnership — beginning well before surgery with thorough medical evaluation and continuing for life with careful post-transplant follow-up.
 
 Before transplantation, both recipient and potential living donor undergo rigorous blood and tissue typing (HLA matching), antibody screening, cardiac and infection clearance, and holistic fitness assessments. Whether preparing for a living-donor transplant (which can sometimes be scheduled pre-emptively before dialysis starts) or navigating the deceased-donor registry, patients need clear, honest guidance at every step.
@@ -419,6 +421,43 @@ At Dr. Pavan Kidney Care, Dr. Pavan Kumar provides dedicated pre-transplant work
     image: '/images/kidney-transplantation.png',
     alt: 'Kidney transplantation diagram showing damaged kidneys, transplanted kidney, and bladder',
     suggestedFile: '/images/kidney-transplantation.png',
+  },
+
+  'interventional-nephrology': {
+    slug: 'interventional-nephrology',
+    category: 'clinical',
+    badge: 'Interventional Care',
+    cardTitle: 'Interventional Nephrology',
+    cardDesc: 'Minimally invasive, ultrasound- and imaging-guided procedures for dialysis access, tunneled catheters, and kidney biopsy.',
+    title: 'Interventional Nephrology & Dialysis Access Procedures',
+    subtitle: 'Minimally invasive, image-guided procedures to establish, maintain, and rescue dialysis access and diagnose kidney disease safely.',
+    seoTitle: 'Interventional Nephrology Procedures in Vijayawada & Poranki',
+    metaDescription: 'Minimally invasive Interventional Nephrology in Poranki, Vijayawada — AV fistula angioplasty, thrombectomy, tunneled dialysis catheter (Permacath) insertion, and ultrasound-guided kidney biopsy.',
+    intro: `Interventional Nephrology is a specialised branch of kidney medicine focused on performing minimally invasive, real-time image-guided procedures using ultrasound and imaging guidance. Rather than waiting for fragmented surgical referrals or undergoing open surgery, patients receive timely, targeted procedures directly coordinated with their kidney care team.
+
+At Dr. Pavan Kidney Care, Interventional Nephrology supports two essential areas of patient care: maintaining reliable vascular access for haemodialysis patients and obtaining precise diagnostic tissue samples when kidney disease requires microscopic clarity. Whether a patient needs a tunneled dialysis catheter placed promptly, a narrowing AV fistula widened before it fails, or an ultrasound-guided percutaneous kidney biopsy, every procedure is carefully planned around patient safety and comfort.
+
+Before any intervention, our team reviews blood counts, coagulation profiles, and blood-thinner medications to minimise bleeding risk, and explains each step in clear language. During the procedure, continuous vital-sign monitoring and live ultrasound guidance allow pinpoint accuracy with minimal trauma to surrounding tissue.
+
+Afterward, structured post-procedure observation — including bed rest and serial urine and vitals monitoring after kidney biopsy, or thrill and site checks after vascular access procedures — helps catch potential complications early, prevent emergency hospitalisations, and extend the life of your dialysis lifeline.`,
+    points: [
+      { title: 'AV Fistula & Graft Angioplasty', detail: 'Minimally invasive balloon dilation to widen narrowed vessels (stenosis) and restore adequate dialysis blood flow.' },
+      { title: 'Access Thrombectomy (Clot Removal)', detail: 'Prompt clot clearance to rescue blocked AV fistulas or grafts and avoid complete access loss.' },
+      { title: 'Tunneled Catheter (Permacath) Insertion', detail: 'Image-guided placement of cuffed central venous catheters for immediate or bridge haemodialysis.' },
+      { title: 'Ultrasound-Guided Kidney Biopsy', detail: 'Safe, real-time ultrasound-guided needle sampling to diagnose nephrotic syndrome, glomerulonephritis, AKI, or graft rejection.' },
+      { title: 'Vessel Mapping & Fistula Maturation', detail: 'Pre-procedural ultrasound vein mapping and balloon-assisted maturation when fistulas need support to develop.' },
+      { title: 'Pre/Post-Procedure Safety & Surveillance', detail: 'Coagulation and medication review beforehand, followed by vitals monitoring and routine thrill/bruit access surveillance.' },
+    ],
+    faqs: [
+      { question: 'What is Interventional Nephrology?', answer: 'Interventional Nephrology uses minimally invasive, ultrasound- and imaging-guided techniques to place and maintain dialysis access (such as tunneled catheters and AV fistula angioplasty) and perform percutaneous kidney biopsies without major open surgery.' },
+      { question: 'Why is angioplasty needed for an AV fistula or graft?', answer: 'Over time, high blood flow and repeated dialysis needles can cause scar-tissue narrowing (stenosis) inside the vessel. Balloon angioplasty gently widens the narrowed segment so dialysis remains effective and the access does not clot.' },
+      { question: 'Is an ultrasound-guided kidney biopsy painful or risky?', answer: 'The biopsy is performed under local anaesthesia using real-time ultrasound guidance to avoid major blood vessels. You may feel brief pressure, followed by 2 to 4 hours of monitored bed rest to ensure there is no bleeding.' },
+      { question: 'When is a tunneled dialysis catheter (Permacath) used?', answer: 'A tunneled cuffed catheter is placed in a central vein (usually in the neck) when haemodialysis is needed right away, while waiting for a new AV fistula to mature, or when a fistula or graft is not feasible.' },
+    ],
+    accent: '#FB6603',
+    image: '/images/interventional-nephrology.png',
+    alt: 'Ultrasound-guided percutaneous kidney biopsy and interventional nephrology procedure diagram',
+    suggestedFile: '/images/interventional-nephrology.png',
   },
 
   /* ════════════════════════════════════════════════════════════════════
@@ -613,7 +652,7 @@ Every patient receives unhurried explanations of lab trends, safe medication rev
       { question: 'What is the difference between a nephrologist and a urologist?', answer: 'A nephrologist is a medical kidney specialist who treats kidney function, high blood pressure, glomerular diseases, dialysis, and transplant follow-up with medicines and therapy. A urologist is a surgical specialist who treats mechanical urinary-tract problems such as stones, blockages, and prostate conditions.' },
       { question: 'When should I consult a nephrologist?', answer: 'You should consult a nephrologist if you have rising creatinine or low eGFR, protein or blood in your urine, uncontrolled blood pressure, diabetes with kidney changes, recurring kidney stones, or significant swelling.' },
       { question: 'Do nephrologists perform surgery?', answer: 'No. Nephrologists manage kidney diseases medically and oversee dialysis and transplant care, working closely with urology and surgical teams whenever an operation is required.' },
-      { question: 'What qualifications does Dr. Pavan Kumar hold in Nephrology?', answer: 'Dr. Pavan Kumar holds MBBS, MD in General Medicine, and DM in Nephrology — the highest super-speciality qualification in kidney medicine — with over 15 years of clinical experience.' },
+      { question: 'What qualifications does Dr. Pavan Kumar hold in Nephrology?', answer: 'Dr. Pavan Kumar holds MBBS, MD in General Medicine, and DM in Nephrology — the highest super-speciality qualification in kidney medicine — with over 11 years of clinical experience.' },
     ],
     accent: '#710908',
     image: '/images/specialty-nephrology.png',
@@ -631,7 +670,7 @@ Every patient receives unhurried explanations of lab trends, safe medication rev
     title: 'Urology: Structural & Surgical Urinary Tract Care',
     subtitle: 'Focused evaluation and procedural coordination for kidney stones, urinary obstructions, bladder health, and urological conditions.',
     seoTitle: 'Urology & Urinary Tract Care in Vijayawada & Poranki',
-    metaDescription: 'Coordinated urology evaluation for kidney stones, urinary tract obstruction, prostate enlargement, and structural urinary conditions at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Coordinated urology evaluation for kidney stones, urinary tract obstruction, prostate enlargement, and structural urinary conditions at Dr. Pavan Kidney Care.',
     intro: `Urology focuses on the structural, mechanical, and surgical health of the urinary tract — encompassing the kidneys, ureters, bladder, and urethra — as well as male reproductive health. Whenever urine flow is physically obstructed by a stone, stricture, enlarged prostate, or anatomical condition, timely urological care helps relieve pain, restore drainage, and protect the kidneys from back-pressure damage.
 
 At Dr. Pavan Kidney Care, nephrology and urology work hand in hand. When diagnostic ultrasound, CT KUB, or X-ray reveals an obstructing kidney stone, hydronephrosis (kidney swelling from blocked urine flow), urinary retention, or structural urinary abnormalities, patients receive coordinated urological assessment without fragmented care.
@@ -667,7 +706,7 @@ Our integrated workflow bridges procedural resolution with long-term medical kid
     title: 'General Medicine: Whole-Body Internal Medicine & Preventive Care',
     subtitle: 'Comprehensive non-surgical adult medical care addressing diabetes, blood pressure, infections, and systemic conditions linked to kidney health.',
     seoTitle: 'General Medicine & Internal Medicine in Vijayawada & Poranki',
-    metaDescription: 'Comprehensive General Medicine care for diabetes, hypertension, fever, metabolic disorders, and preventive health screening at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Comprehensive General Medicine care for diabetes, hypertension, fever, metabolic disorders, and preventive health screening at Dr. Pavan Kidney Care.',
     intro: `General Medicine (Internal Medicine) forms the foundation of adult healthcare, taking a whole-body view of how cardiovascular, metabolic, endocrine, infectious, and renal systems interact. Because chronic conditions such as diabetes, hypertension, thyroid disorders, and systemic infections are major drivers of kidney stress, strong internal medicine care is often the first line of defence for lifelong kidney protection.
 
 With Dr. Pavan Kumar's MD in General Medicine alongside his DM in Nephrology, patients benefit from integrated medical evaluation that looks at the complete health picture rather than treating isolated lab numbers. Whether managing newly diagnosed diabetes, controlling stubborn blood pressure, investigating prolonged fever or fatigue, or evaluating electrolyte disturbances, every consultation connects general medical health with organ protection.
@@ -703,7 +742,7 @@ General Medicine also plays a central role in preventive screening and medicatio
     title: 'General Surgery: Coordinated Surgical & Dialysis Access Support',
     subtitle: 'Safe, multidisciplinary surgical evaluation and coordination for vascular access, abdominal concerns, and transplant readiness.',
     seoTitle: 'General Surgery Support & Surgical Care in Vijayawada & Poranki',
-    metaDescription: 'Coordinated General Surgery support for dialysis access, abdominal conditions, and peri-operative kidney-safe surgical planning at Dr. Pavan Kidney Care Centre.',
+    metaDescription: 'Coordinated General Surgery support for dialysis access, abdominal conditions, and peri-operative kidney-safe surgical planning at Dr. Pavan Kidney Care.',
     intro: `General Surgery provides essential operative care across abdominal, soft-tissue, and vascular access needs, and plays a vital supporting role within a comprehensive kidney care hospital. Patients living with kidney disease, diabetes, or dialysis requirements often need thoughtful surgical planning that protects remaining renal function, manages fluid balance carefully, and avoids kidney-toxic medications during recovery.
 
 In kidney care, surgical coordination is particularly important for creating and maintaining dialysis access — such as arteriovenous (AV) fistulas, AV grafts, and peritoneal dialysis (CAPD) catheters — as well as evaluating abdominal complaints, hernias, gallbladder or soft-tissue issues, and collaborating within multidisciplinary kidney transplant teams.

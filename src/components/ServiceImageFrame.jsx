@@ -38,8 +38,9 @@ export default function ServiceImageFrame({
             <img
               src={src}
               alt={alt}
+              decoding="async"
               onError={() => setFailed(true)}
-              className="w-full h-full object-cover rounded-2xl"
+              className="w-full h-full object-contain rounded-2xl bg-white/85 p-2"
             />
           ) : (
             <PlaceholderSurface
@@ -55,7 +56,7 @@ export default function ServiceImageFrame({
   }
 
   return (
-    <div className="relative w-full sm:w-[240px] md:w-[260px] lg:w-[280px] h-[155px] sm:h-[150px] shrink-0">
+    <div className="relative w-full sm:w-[210px] md:w-[240px] lg:w-[270px] h-[180px] sm:h-[150px] shrink-0">
       <div
         className="absolute -inset-1.5 rounded-[22px] pointer-events-none opacity-60"
         style={{ background: `radial-gradient(circle, ${accent}25 0%, transparent 72%)`, filter: 'blur(12px)' }}
@@ -75,6 +76,7 @@ export default function ServiceImageFrame({
             src={src}
             alt={alt}
             loading="lazy"
+            decoding="async"
             onError={() => setFailed(true)}
             className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
           />

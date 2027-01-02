@@ -18,7 +18,6 @@ const cardStyle = {
   WebkitBackdropFilter: 'blur(30px) saturate(180%)',
   border: '1px solid rgba(255,255,255,0.75)',
   borderRadius: 28,
-  padding: 32,
   boxShadow: '0 20px 60px rgba(113,9,8,0.06), 0 4px 16px rgba(113,9,8,0.03)',
   transition: 'transform 0.4s cubic-bezier(0.22,1,0.36,1), box-shadow 0.4s cubic-bezier(0.22,1,0.36,1), border-color 0.4s ease',
 }
@@ -68,7 +67,7 @@ export default function SpecialitiesGrid() {
                 <Link
                   to={`/services/${slug}`}
                   style={cardStyle}
-                  className="h-full flex flex-col justify-between group no-underline"
+                  className="h-full p-6 sm:p-7 lg:p-8 flex flex-col justify-between group no-underline"
                   onMouseEnter={(e) => {
                     e.currentTarget.style.transform = 'translateY(-8px)'
                     e.currentTarget.style.borderColor = 'rgba(251,102,3,0.4)'

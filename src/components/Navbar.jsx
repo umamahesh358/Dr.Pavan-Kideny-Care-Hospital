@@ -205,7 +205,7 @@ export default function Navbar() {
                 <a href="tel:+917842907155" className="btn-primary w-full justify-center" onClick={() => setOpen(false)}>
                   <Phone size={15} /> Call Now
                 </a>
-                <p className="text-center text-xs text-[#4a0605]/40 mt-3">Mon–Sat · 9AM – 7PM</p>
+                <p className="text-center text-xs text-[#4a0605]/55 mt-3">Mon–Sun · 24/7 (Emergency Dialysis)</p>
               </div>
             </motion.div>
           </>

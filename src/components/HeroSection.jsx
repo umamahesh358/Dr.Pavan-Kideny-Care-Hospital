@@ -40,8 +40,8 @@ export default function HeroSection() {
               </motion.div>
 
               <motion.h1 {...fadeUp(0.2)} className="font-display font-bold leading-[1.12] mb-4 sm:mb-5">
-                <span className="block text-2xl sm:text-3xl lg:text-4xl xl:text-[46px] text-[#1a0a0a]">Advanced Kidney Care,</span>
-                <span className="block text-2xl sm:text-3xl lg:text-4xl xl:text-[46px] gradient-text">Delivered with Precision and Compassion.</span>
+                <span className="block text-2xl sm:text-3xl lg:text-[38px] xl:text-[46px] text-[#1a0a0a]">Advanced Kidney Care,</span>
+                <span className="block text-2xl sm:text-3xl lg:text-[38px] xl:text-[46px] gradient-text">Delivered with Precision and Compassion.</span>
               </motion.h1>
 
               <motion.p {...fadeUp(0.25)} className="text-[#710908] text-[15px] sm:text-base font-semibold mb-3">
@@ -58,7 +58,7 @@ export default function HeroSection() {
               </motion.div>
 
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55, duration: 0.6 }}
-                className="grid grid-cols-1 sm:flex sm:flex-wrap gap-3">
+                className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {stats.map(({ icon: Icon, value, label, color }, i) => (
                   <motion.div key={label}
                     initial={{ opacity: 0, scale: 0.85 }} animate={{ opacity: 1, scale: 1 }}
@@ -92,7 +92,8 @@ export default function HeroSection() {
                 <img
                   src="/images/heroImg.png"
                   alt="Dr. Pavan Kumar — Expert Kidney Care"
-                  className="relative z-10 object-contain object-top lg:object-right-top drop-shadow-2xl max-h-[34vh] sm:max-h-[42vh] lg:max-h-[62vh] xl:max-h-[68vh] w-auto max-w-full"
+                  decoding="async"
+                  className="relative z-10 object-contain object-top lg:object-right-top drop-shadow-2xl max-h-[34vh] sm:max-h-[42vh] lg:max-h-[60vh] xl:max-h-[68vh] w-auto max-w-full"
                 />
               </div>
             </motion.div>

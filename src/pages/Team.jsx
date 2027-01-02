@@ -26,7 +26,7 @@ const expertise = [
 ]
 
 const highlights = [
-  { value: '15+', label: 'Years of Experience' },
+  { value: '11+', label: 'Years of Experience' },
   { value: '5,000+', label: 'Patients Treated' },
   { value: '24/7', label: 'Emergency Availability' },
   { value: 'NABH', label: 'Certified Practice' },
@@ -76,7 +76,7 @@ export default function Team() {
     <>
       <SEO
         title="Dr. Pavan Kumar — Best Nephrologist in Vijayawada & Poranki | MBBS, MD, DM (Nephrology)"
-        description="Meet Dr. Pavan Kumar, consultant nephrologist and best kidney specialist in Vijayawada and Poranki, Andhra Pradesh. 15+ years' experience, 5,000+ patients treated across CKD, dialysis, kidney transplant, hypertension and diabetic nephropathy care."
+        description="Meet Dr. Pavan Kumar, consultant nephrologist and best kidney specialist in Vijayawada and Poranki, Andhra Pradesh. 11+ years' experience, 5,000+ patients treated across CKD, dialysis, kidney transplant, hypertension and diabetic nephropathy care."
         path="/team"
         jsonLd={physicianSchema}
       />
@@ -139,7 +139,7 @@ export default function Team() {
               </p>
               <p className="leading-relaxed mb-7 sm:mb-8 text-base sm:text-lg text-[#A35E5D] max-w-[620px]">
                 As the founder of Dr. Pavan Kidney Care, Dr. Pavan Kumar is a super-specialty
-                trained nephrologist bringing over 15 years of dedicated expertise to the complete
+                trained nephrologist bringing over 11 years of dedicated expertise to the complete
                 spectrum of kidney disorders—from early-stage CKD to complex dialysis and transplant care.
               </p>
 
@@ -155,9 +155,9 @@ export default function Team() {
           {/* Highlight stats */}
           <motion.div {...fadeUp} className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-16">
             {highlights.map(({ value, label }) => (
-              <div key={label} style={glassCard} className="px-6 py-6 text-center">
-                <div className="font-display font-bold" style={{ fontSize: 34, color: '#710908' }}>{value}</div>
-                <div style={{ fontSize: 13, color: '#A35E5D', marginTop: 4 }}>{label}</div>
+              <div key={label} style={glassCard} className="px-4 py-5 sm:px-6 sm:py-6 text-center">
+                <div className="font-display font-bold text-2xl sm:text-3xl lg:text-[34px] text-[#710908]">{value}</div>
+                <div className="text-xs sm:text-[13px] text-[#A35E5D] mt-1">{label}</div>
               </div>
             ))}
           </motion.div>
@@ -180,7 +180,7 @@ export default function Team() {
                 unwavering confidence and precision.
               </p>
               <p>
-                Over the past 15 years, he has successfully treated more than 5,000 patients across
+                Over the past 11 years, he has successfully treated more than 5,000 patients across
                 Vijayawada and South India. His clinical focus spans chronic kidney disease (CKD),
                 acute kidney injury (AKI), advanced dialysis management, kidney transplantation,
                 resistant hypertension, and diabetic kidney disease.
@@ -210,7 +210,7 @@ export default function Team() {
           <div className="grid md:grid-cols-3 gap-6">
             {education.map((e, i) => (
               <motion.div key={e.degree} {...fadeUp} transition={{ ...fadeUp.transition, delay: i * 0.1 }}
-                style={glassCard} className="px-7 py-8">
+                style={glassCard} className="p-6 sm:px-7 sm:py-8">
                 <div className="w-12 h-12 rounded-2xl flex items-center justify-center mb-5"
                   style={{ background: 'linear-gradient(135deg, rgba(113,9,8,0.10), rgba(251,102,3,0.16))' }}>
                   <GraduationCap size={22} style={{ color: '#710908' }} />
@@ -237,7 +237,7 @@ export default function Team() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {expertise.map(({ icon: Icon, title, desc }, i) => (
               <motion.div key={title} {...fadeUp} transition={{ ...fadeUp.transition, delay: (i % 3) * 0.08 }}
-                style={glassCard} className="px-7 py-8">
+                style={glassCard} className="p-6 sm:px-7 sm:py-8">
                 <div className="w-12 h-12 rounded-2xl flex items-center justify-center mb-5"
                   style={{ background: 'linear-gradient(135deg, rgba(113,9,8,0.10), rgba(251,102,3,0.16))' }}>
                   <Icon size={22} style={{ color: '#FB6603' }} />
@@ -255,7 +255,7 @@ export default function Team() {
         <div className="relative z-10 max-w-[1100px] mx-auto px-5 sm:px-6">
           <div className="grid md:grid-cols-2 gap-6">
             {/* Achievements */}
-            <motion.div {...fadeUp} style={glassCard} className="px-8 py-9">
+            <motion.div {...fadeUp} style={glassCard} className="p-6 sm:px-8 sm:py-9">
               <p className="mb-4" style={sectionLabel}>Milestones</p>
               <h3 className="font-display font-bold mb-6" style={{ fontSize: 26, color: '#710908' }}>
                 Achievements
@@ -272,7 +272,7 @@ export default function Team() {
 
             {/* Memberships + Languages */}
             <div className="flex flex-col gap-6">
-              <motion.div {...fadeUp} style={glassCard} className="px-8 py-9">
+              <motion.div {...fadeUp} style={glassCard} className="p-6 sm:px-8 sm:py-9">
                 <p className="mb-4" style={sectionLabel}>Affiliations</p>
                 <h3 className="font-display font-bold mb-6" style={{ fontSize: 26, color: '#710908' }}>
                   Professional Memberships
@@ -287,7 +287,7 @@ export default function Team() {
                 </ul>
               </motion.div>
 
-              <motion.div {...fadeUp} style={glassCard} className="px-8 py-9">
+              <motion.div {...fadeUp} style={glassCard} className="p-6 sm:px-8 sm:py-9">
                 <div className="flex items-center gap-3 mb-4">
                   <Languages size={20} style={{ color: '#FB6603' }} />
                   <h3 className="font-display font-bold" style={{ fontSize: 22, color: '#710908' }}>Languages Spoken</h3>
